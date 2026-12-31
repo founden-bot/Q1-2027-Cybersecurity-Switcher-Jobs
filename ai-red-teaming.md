@@ -1,10 +1,10 @@
 # AI Security, LLM Security & Red-Teaming Jobs (Q1 2027)
 
-730 jobs open AI security engineering, LLM vulnerability research, and adversarial red-teaming roles. Updated **December 31, 2026**. [Back to README](README.md) · [Filter interactively on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=ai-security&src=github-q1-switchers) · [Subscribe by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=offensive-security).
+728 jobs open AI security engineering, LLM vulnerability research, and adversarial red-teaming roles. Updated **December 31, 2026**. [Back to README](README.md) · [Filter interactively on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=ai-security&src=github-q1-switchers) · [Subscribe by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=offensive-security).
 
 **Clearance or visa** is what the posting itself says. Empty means it says nothing, so ask.
 
-## United States (542)
+## United States (540)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@
 | [Head of Security](https://cyberjobs.cc/jobs/head-of-security-554a075d7ff6?src=github-q1-switchers) | Assembled | San Francisco, CA | $270,000–$330,000/yr |  | Dec 29 |
 | [Lead Offensive Security Engineer (Specular)](https://cyberjobs.cc/jobs/lead-offensive-security-engineer-specular-40c628d783a6?src=github-q1-switchers) | Cogent Security | Remote, US | $100,000–$300,000/yr |  | Dec 29 |
 | [AI Security Engineering Director](https://cyberjobs.cc/jobs/ai-security-engineering-director-ff9eb7746598?src=github-q1-switchers) | DTCC | Jersey City, NJ +3 more | $125,000–$220,000/yr | Clearance | Dec 29 |
+| [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-0c18c2b94843?src=github-q1-switchers) | First Resonance | Los Angeles | $150,000–$180,000/yr |  | Dec 29 |
 | [Senior Security Engineer, Product](https://cyberjobs.cc/jobs/senior-security-engineer-product-7cb5deeb9e95?src=github-q1-switchers) | Payabli | Remote (United States) |  |  | Dec 29 |
 | [AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)](https://cyberjobs.cc/jobs/ai-security-cybersecurity-technology-intern-full-time-internship-jan-june-2027-36c7c91fc6e4?src=github-q1-switchers) | State Street | Austin, Texas; BOSTON; Quincy, Massachusetts | $41,600–$65,000/yr |  | Dec 29 |
 | [AI Agent Abuse Prevention – Principal Security Engineer](https://cyberjobs.cc/jobs/ai-agent-abuse-prevention-principal-security-engineer-ca23b2aaf894?src=github-q1-switchers) | Zendesk | Remote, Texas +5 more | $200,000–$300,000/yr |  | Dec 29 |
@@ -32,6 +33,7 @@
 | [Senior Security Engineer, Agentic AI & Automation (Hybrid - Seattle, WA)](https://cyberjobs.cc/jobs/senior-security-engineer-agentic-ai-automation-hybrid-seattle-wa-f13eb449725e?src=github-q1-switchers) | Nordstrom | Seattle, WA | $142,000–$220,500/yr |  | Dec 23 |
 | [Member of Technical Staff, Product Security](https://cyberjobs.cc/jobs/member-of-technical-staff-product-security-0aa1665f3ae9?src=github-q1-switchers) | Profound | New York, New York | $200,000–$250,000/yr |  | Dec 23 |
 | [Security Architecture & Threat Modeling Manager](https://cyberjobs.cc/jobs/security-architecture-threat-modeling-manager-d6c8ea286598?src=github-q1-switchers) | Bank of America | Washington; Jacksonville; Denver; Chicago | $153,500–$212,100/yr |  | Dec 22 |
+| [Senior Security Analyst](https://cyberjobs.cc/jobs/senior-security-analyst-22e1bd9636de?src=github-q1-switchers) | Bestow | Remote, US | $120,000–$140,000/yr |  | Dec 22 |
 | [Security Researcher](https://cyberjobs.cc/jobs/security-researcher-8f4e101bb1df?src=github-q1-switchers) | BeyondTrust | Remote Canada \| Remote United States |  |  | Dec 22 |
 | [Senior AI/LLM Penetration Tester](https://cyberjobs.cc/jobs/senior-ai-llm-penetration-tester-2e6fb4ead3c6?src=github-q1-switchers) | Bishop Fox | Remote (U.S. Remote) |  | No visa sponsorship | Dec 22 |
 | [Senior AI Identity Security Engineer](https://cyberjobs.cc/jobs/senior-ai-identity-security-engineer-be1d2f5a8044?src=github-q1-switchers) | Humana | Remote (Louisville, KY; Charlotte +7 more) | $117,600–$161,700/yr |  | Dec 22 |
@@ -61,7 +63,6 @@
 | [Security Analyst I - Data and AI Security](https://cyberjobs.cc/jobs/security-analyst-i-data-and-ai-security-def5ef3a45d1?src=github-q1-switchers) | Mortenson | Minneapolis, MN, United States | $79,300–$119,100/yr | No visa sponsorship | Dec 18 |
 | [Senior Principal Engineer, Application & Software Security](https://cyberjobs.cc/jobs/senior-principal-engineer-application-software-security-38583808fc37?src=github-q1-switchers) | Regeneron | SLEEPY HOLLOW; Warren, United States | $153,500–$250,500/yr |  | Dec 18 |
 | [Principal AI Security SA, AWS Security & Networking](https://cyberjobs.cc/jobs/principal-ai-security-sa-aws-security-networking-b45563b2e281?src=github-q1-switchers) | Amazon | Arlington, VA +6 more | $210,200–$284,300/yr |  | Dec 17 |
-| [Director, Cybersecurity Research – AI, Applied Cryptography & Emerging Technologies](https://cyberjobs.cc/jobs/director-cybersecurity-research-ai-applied-cryptography-emerging-technologies-61c0de73c9da?src=github-q1-switchers) | American Express | Sunrise, FL +5 more | $144,250–$256,250/yr |  | Dec 17 |
 | [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-f4de4dae2468?src=github-q1-switchers) | Apollo GraphQL | Remote (US and Canada time zones (remote)) | $210,000–$255,000/yr |  | Dec 17 |
 | [Security Engineer - Corporate Security](https://cyberjobs.cc/jobs/security-engineer-corporate-security-ad38a75fba18?src=github-q1-switchers) | Bitsight | Remote (Boston, MA; Raleigh, NC; Remote USA) | $92,000–$115,000/yr |  | Dec 17 |
 | [Principal Security Researcher, Agentic Red Teaming (Remote)](https://cyberjobs.cc/jobs/principal-security-researcher-agentic-red-teaming-remote-dc67f35ce925?src=github-q1-switchers) | CrowdStrike | Remote (USA - Remote) | $195,000–$310,000/yr |  | Dec 17 |
@@ -127,11 +128,10 @@
 | [Professional Services Consultant - AI Security](https://cyberjobs.cc/jobs/professional-services-consultant-ai-security-b88c0d077e12?src=github-q1-switchers) | Cato Networks | USA |  |  | Dec 11 |
 | [Manager, IAM Authentication (Remote)](https://cyberjobs.cc/jobs/manager-iam-authentication-remote-01db3ada9633?src=github-q1-switchers) | CrowdStrike | Remote (USA - Remote) | $125,000–$180,000/yr |  | Dec 11 |
 | [AI Security Engineering Lead](https://cyberjobs.cc/jobs/ai-security-engineering-lead-b30c59d82609?src=github-q1-switchers) | ELSA | Remote (Phú Nhuận, Vietnam; Asia +4 more) |  |  | Dec 11 |
-| [Senior Engineer – Software Supply Chain Security](https://cyberjobs.cc/jobs/senior-engineer-software-supply-chain-security-6bb2796e2866?src=github-q1-switchers) | GEICO | Bethesda, MD; Palo Alto +3 more | $100,000–$215,000/yr | No visa sponsorship | Dec 11 |
 
 The newest 120 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=ai-security&src=github-q1-switchers).
 
-## Canada (58)
+## Canada (55)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -155,7 +155,6 @@ The newest 120 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Software Engineer III - AI Security Engineer](https://cyberjobs.cc/jobs/software-engineer-iii-ai-security-engineer-c3b17e30152d?src=github-q1-switchers) | TD Bank | Toronto, Ontario | CAD 125,500–154,000/yr |  | Dec 9 |
 | [Lead Software Engineer -Agentic Cyber Operations & Platforms](https://cyberjobs.cc/jobs/lead-software-engineer-agentic-cyber-operations-platforms-25d889270692?src=github-q1-switchers) | Allstate | Remote (Canada - Remote) | CAD 93,500–143,500/yr |  | Dec 8 |
 | [AI Security Research Engineer](https://cyberjobs.cc/jobs/ai-security-research-engineer-66e9b061a4d9?src=github-q1-switchers) | Qualcomm | Boxborough, MA +7 more | $117,800–$176,600/yr |  | Dec 8 |
-| [Senior Application Security Engineer for Artificial Intelligence Security Testing](https://cyberjobs.cc/jobs/senior-application-security-engineer-for-artificial-intelligence-security-0489b7a3803d?src=github-q1-switchers) | BMO | Toronto, ON, CAN | CAD 105,000–215,000/yr |  | Dec 7 |
 | [Staff Security Engineer, IAM](https://cyberjobs.cc/jobs/staff-security-engineer-iam-fe99b311d27e?src=github-q1-switchers) | GitLab | Remote, Canada; Remote, United States | $168,000–$238,000/yr |  | Dec 7 |
 | [Staff Product Security Engineer](https://cyberjobs.cc/jobs/staff-product-security-engineer-8417c064752c?src=github-q1-switchers) | Serve Robotics | Remote (USA (remote)) | $210,000–$250,000/yr |  | Dec 5 |
 | [Senior Security DevOps Engineer](https://cyberjobs.cc/jobs/senior-security-devops-engineer-95cbfcad75f5?src=github-q1-switchers) | TailorCare | Montreal, Quebec, Canada; United States |  |  | Dec 4 |
@@ -166,8 +165,6 @@ The newest 120 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Staff Engineer - AI Security](https://cyberjobs.cc/jobs/staff-engineer-ai-security-f61c7c413f65?src=github-q1-switchers) | Huawei Technologies Canada Co. | Vancouver, British Columbia, Canada | CAD 127,000–225,000/yr |  | Nov 25 |
 | [Senior Manager, Engineering (AI Security)](https://cyberjobs.cc/jobs/senior-manager-engineering-ai-security-197c111a808e?src=github-q1-switchers) | TD Bank | Toronto, Ontario | CAD 148,800–190,100/yr |  | Nov 25 |
 | [Lead Application Security Engineer](https://cyberjobs.cc/jobs/lead-application-security-engineer-d25a61002ec5?src=github-q1-switchers) | Arctic Wolf | Remote, Canada | CAD 60,000–211,000/yr |  | Nov 23 |
-| [Audit Manager – AI Technology, Cyber, Data & GenAI Engineering - Vice President](https://cyberjobs.cc/jobs/audit-manager-ai-technology-cyber-data-genai-engineering-vice-president-e03b9bf43bbf?src=github-q1-switchers) | Citi | Mississauga, ON, Canada | CAD 111,600–161,600/yr |  | Nov 23 |
-| [Senior Audit Manager – AI Technology, Cyber, Data & GenAI Engineering - Senior Vice Presi…](https://cyberjobs.cc/jobs/senior-audit-manager-ai-technology-cyber-data-genai-engineering-senior-vice-2f66ef04b92f?src=github-q1-switchers) | Citi | Mississauga, ON, Canada | CAD 141,600–212,400/yr |  | Nov 23 |
 | [Software Engineer, Application Security (all levels)](https://cyberjobs.cc/jobs/software-engineer-application-security-all-levels-1f906f01ae5d?src=github-q1-switchers) | Render | Remote (SF or Remote (US/Canada)) | $170,000–$290,000/yr |  | Nov 20 |
 | [Senior Security Engineer, AI Security](https://cyberjobs.cc/jobs/senior-security-engineer-ai-security-4ce8964506d6?src=github-q1-switchers) | Beacon Holdings | New York, NY |  |  | Nov 19 |
 | [Senior Security Advisor – Security Architecture and Threat Modeling](https://cyberjobs.cc/jobs/senior-security-advisor-security-architecture-and-threat-modeling-14ef18feb028?src=github-q1-switchers) | Intact Financial | Toronto, Canada; Ottawa +9 more |  | No visa sponsorship | Nov 19 |
@@ -194,10 +191,11 @@ The newest 120 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Applied AI, Forward Deployed Engineer - Cybersecurity (Canada)](https://cyberjobs.cc/jobs/applied-ai-forward-deployed-engineer-cybersecurity-canada-f84797bfb43f?src=github-q1-switchers) | Mistral AI | Montreal |  |  | Jul 27 |
 | [Machine Learning Manager, Security & Research](https://cyberjobs.cc/jobs/machine-learning-manager-security-research-2f8400783532?src=github-q1-switchers) | Intuition Machines | Remote (Buenos Aires, Buenos Aires +3 more) |  |  | Jul 1 |
 
-## United Kingdom and Ireland (67)
+## United Kingdom and Ireland (69)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Application Security Analyst](https://cyberjobs.cc/jobs/application-security-analyst-f42ffbfdc4c2?src=github-q1-switchers) | Thales | Belfast Arnott House |  | No visa sponsorship | Dec 31 |
 | [Principal AI Security Consultant](https://cyberjobs.cc/jobs/principal-ai-security-consultant-f623803ca9a9?src=github-q1-switchers) | ControlPlane | Remote and/or London (right to work in UK or EU required) |  |  | Dec 23 |
 | [Senior AI Product Security Engineer](https://cyberjobs.cc/jobs/senior-ai-product-security-engineer-8573392d06b0?src=github-q1-switchers) | Zendesk | Dublin, Ireland |  |  | Dec 23 |
 | [Senior Detection Engineer - Applications - (Hybrid OR Remote)](https://cyberjobs.cc/jobs/senior-detection-engineer-applications-hybrid-or-remote-16fe1b797771?src=github-q1-switchers) | Allstate | Belfast 10 Mays Meadow; Der-Derry/Londonderry, United Kingd… |  | No visa sponsorship | Dec 22 |
@@ -243,6 +241,7 @@ The newest 120 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Penetration Tester & AI Security Engineer](https://cyberjobs.cc/jobs/penetration-tester-ai-security-engineer-56efe77800f4?src=github-q1-switchers) | Javelin Global Commodities | London, London, United Kingdom |  |  | Nov 10 |
 | [Chief Information Security Officer](https://cyberjobs.cc/jobs/chief-information-security-officer-2119a8879c59?src=github-q1-switchers) | Decentralized Masters | Remote (Miami, Florida +7 more) |  |  | Nov 6 |
 | [Security Architect](https://cyberjobs.cc/jobs/security-architect-8c94b0c3de04?src=github-q1-switchers) | Flo Health | London | GBP 100,000–130,000/yr |  | Nov 6 |
+| [Senior DevSecOps Engineer](https://cyberjobs.cc/jobs/senior-devsecops-engineer-1ec139ed1da8?src=github-q1-switchers) | Arbor Education | Remote (United Kingdom) |  | No visa sponsorship | Nov 5 |
 | [AI Security Engineer](https://cyberjobs.cc/jobs/ai-security-engineer-b858b67ed94d?src=github-q1-switchers) | OLIX | London, UK | GBP 139,000/yr |  | Nov 3 |
 | [Security engineer, application security (UK)](https://cyberjobs.cc/jobs/security-engineer-application-security-uk-653b1d8fe8a1?src=github-q1-switchers) | Writer | London, UK |  |  | Nov 3 |
 | [Security engineer, detection and response (UK)](https://cyberjobs.cc/jobs/security-engineer-detection-and-response-uk-8d6ef62c719b?src=github-q1-switchers) | Writer | London, UK |  |  | Nov 3 |
@@ -266,7 +265,7 @@ The newest 120 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Senior Platform Security Engineer - AI Resilience & Security Enhancements (Contract)](https://cyberjobs.cc/jobs/senior-platform-security-engineer-ai-resilience-security-enhancements-contract-a2a8fbb52e0f?src=github-q1-switchers) | Form3 | Remote (100% Remote (Europe\*)) |  |  | Jul 14 |
 | [AI Security Consultant](https://cyberjobs.cc/jobs/ai-security-consultant-7b12c98178fb?src=github-q1-switchers) | IOActive | Remote (United States), Remote (United Kingdom) +2 more | $75,000–$175,000/yr |  | Oct 14 |
 
-## Europe (102)
+## Europe (103)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -361,6 +360,7 @@ The newest 120 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-3f04e3bf076b?src=github-q1-switchers) | YGO | Remote (Potsdam, Brandenburg) |  |  | Oct 1 |
 | [IT Administrator - AI & Cybersecurity](https://cyberjobs.cc/jobs/it-administrator-ai-cybersecurity-82732cedcbfe?src=github-q1-switchers) | Voodoo | Paris |  |  | Sep 28 |
 | [Lead Security Engineer (m/w/d)](https://cyberjobs.cc/jobs/lead-security-engineer-m-w-d-dacf976d0949?src=github-q1-switchers) | Recare | Remote (Berlin, Berlin, Germany) |  |  | Sep 24 |
+| [Senior Enterprise Architect (AI and Frontier Security)](https://cyberjobs.cc/jobs/senior-enterprise-architect-ai-and-frontier-security-de73964aa06e?src=github-q1-switchers) | Akamai | Remote (Poland) |  |  | Sep 15 |
 | [Offensive Security Engineer - EMEA](https://cyberjobs.cc/jobs/offensive-security-engineer-emea-006d250caf60?src=github-q1-switchers) | ClickHouse | Remote (EMEA) |  |  | Aug 3 |
 | [Staff/Principal Software Engineer (AI Security)](https://cyberjobs.cc/jobs/staff-principal-software-engineer-ai-security-4553ad493a23?src=github-q1-switchers) | Cyberhaven | Remote (Bangalore) |  |  | Jul 23 |
 | [Senior Platform Security Engineer - AI Resilience & Security Enhancements (Contract)](https://cyberjobs.cc/jobs/senior-platform-security-engineer-ai-resilience-security-enhancements-contract-a2a8fbb52e0f?src=github-q1-switchers) | Form3 | Remote (100% Remote (Europe\*)) |  |  | Jul 14 |
