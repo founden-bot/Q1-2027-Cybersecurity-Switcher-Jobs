@@ -1,12 +1,12 @@
 # Paid AI-Security & Cybersecurity Evaluation Contracts (Q1 2027)
 
-49 open hourly and per-task expert contracts across AI security labs and evaluation networks (AfterQuery, Applied Work, Mercor, Turing, Terac, IXO, SuperAnnotate, Sovrano AI, and micro1). Updated **December 31, 2026**. [Back to README](README.md) · [Compare weekly commitments on CyberJobs.cc](https://cyberjobs.cc/part-time-cybersecurity-contracts?src=github-q1-switchers) · [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct).
+54 open hourly and per-task expert contracts across AI security labs and evaluation networks (AfterQuery, Applied Work, Mercor, Turing, Terac, IXO, SuperAnnotate, Sovrano AI, and micro1). Updated **January 1, 2027**. [Back to README](README.md) · [Compare weekly commitments on CyberJobs.cc](https://cyberjobs.cc/part-time-cybersecurity-contracts?src=github-q1-switchers) · [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct).
 
 Non-micro1 labs and specialist evaluation networks are listed first so engineers can compare rates and eligibility across multiple paying platforms.
 
 Per-platform RSS feeds: [AfterQuery](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct&platform=afterquery) · [Applied Work](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct&platform=appliedwork) · [Mercor](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct&platform=mercor) · [Turing](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct&platform=turing) · [Terac](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct&platform=terac) · [IXO](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct&platform=ixo) · [SuperAnnotate](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct&platform=superannotate) · [Sovrano AI](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct&platform=sovrano-ai).
 
-## United States (17)
+## United States (21)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -26,7 +26,11 @@ Per-platform RSS feeds: [AfterQuery](https://cyberjobs.cc/feeds/rss.xml?source=r
 | [Public Compliance Officer](https://cyberjobs.cc/jobs/public-compliance-officer-6da2014ce9c6?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=6da2014c-e9c6-4d44-bf64-b5ef396a6931&src=github-q1-switchers) | Turing | Remote (United States) |  |  | Nov 7 |
 | [IT Operations Engineer](https://cyberjobs.cc/jobs/it-operations-engineer-64dded091713?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=64dded09-1713-408f-aa40-795fb0550809&src=github-q1-switchers) | micro1 | Remote | $125,000–$150,000/yr |  | Dec 5 |
 | [GRC Engineer](https://cyberjobs.cc/jobs/grc-engineer-54f098a34ad5?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=54f098a3-4ad5-43ee-bf93-4d52697e32b1&src=github-q1-switchers) | micro1 | Remote | $200,000–$250,000/yr |  | Dec 3 |
-| [Member of Technical Staff, Vulnerability Researcher](https://cyberjobs.cc/jobs/member-of-technical-staff-vulnerability-researcher-4a519fd151d3?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=4a519fd1-51d3-41be-9cc0-d3b2007e7dd1&src=github-q1-switchers) | micro1 | Remote | $150,000–$200,000/yr |  | Jul 20 |
+| [Federal Government Auditor](https://cyberjobs.cc/jobs/federal-government-auditor-6585689a15e2?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=6585689a-15e2-4ff9-bbe0-7a5548831b89&src=github-q1-switchers) | micro1 | Remote | $65–$75/hr |  | Nov 25 |
+| [Federal IT Specialist (Security & Systems)](https://cyberjobs.cc/jobs/federal-it-specialist-security-systems-7197a9807d2c?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=7197a980-7d2c-4446-981c-29a7d06ff1d6&src=github-q1-switchers) | micro1 | Remote | $70–$90/hr |  | Nov 25 |
+| [AI Product Tester (Consumer Safety & Security)](https://cyberjobs.cc/jobs/ai-product-tester-consumer-safety-security-9ba4befcc08f?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=9ba4befc-c08f-4c61-b342-481ccef9da5d&src=github-q1-switchers) | micro1 | Remote | $21–$35/hr |  | Nov 23 |
+| [AI Safety & Evaluation Specialist](https://cyberjobs.cc/jobs/ai-safety-evaluation-specialist-ea512334146e?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=ea512334-146e-4adc-8938-fcb6c9475c09&src=github-q1-switchers) | micro1 | Remote | $30–$50/hr |  | Nov 9 |
+| [Data Privacy Specialist](https://cyberjobs.cc/jobs/data-privacy-specialist-3ad6214e4d39?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=3ad6214e-4d39-43f6-b5fc-73c4e3299505&src=github-q1-switchers) | micro1 | Remote | $30–$60/hr |  | Nov 9 |
 
 ## Canada (3)
 
@@ -45,7 +49,7 @@ Per-platform RSS feeds: [AfterQuery](https://cyberjobs.cc/feeds/rss.xml?source=r
 | [Principal Cybersecurity Expert](https://cyberjobs.cc/jobs/principal-cybersecurity-expert-66860820a6af?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=66860820-a6af-428b-bcd8-17810e5aa204&src=github-q1-switchers) | Turing | Remote (United States, United Arab Emirates +6 more) |  |  | Nov 19 |
 | [Application Security Engineer – CVE & Vulnerability Research](https://cyberjobs.cc/jobs/application-security-engineer-cve-vulnerability-research-f15a0a29d34a?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=f15a0a29-d34a-44e7-85b6-2e88131c96e7&src=github-q1-switchers) | Anyone AI | Remote (Argentina - Fully Remote) | $65/hr |  | Oct 10 |
 
-## Jobs spanning all four regions (31)
+## Jobs spanning all four regions (32)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -77,8 +81,9 @@ Per-platform RSS feeds: [AfterQuery](https://cyberjobs.cc/feeds/rss.xml?source=r
 | [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-7fb09ddc5556?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=7fb09ddc-5556-4cff-90ae-3537f2e77405&src=github-q1-switchers) | AfterQuery | Remote in 139 countries |  |  | May 26 |
 | [Compliance Officer Expert](https://cyberjobs.cc/jobs/compliance-officer-expert-e9967d9fd383?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=e9967d9f-d383-4cd7-8a98-6cf673e02b8b&src=github-q1-switchers) | AfterQuery | Remote in 139 countries | $75/hr |  | Feb 16 |
 | [Audit and Controls Reviewer](https://cyberjobs.cc/jobs/audit-and-controls-reviewer-8f4ab0fbc095?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=8f4ab0fb-c095-4bcc-bb78-150445258635&src=github-q1-switchers) | micro1 | Remote in 222 countries | $30–$90/hr |  | Dec 18 |
-| [Cybersecurity Challenge Expert (TryHackMe)](https://cyberjobs.cc/jobs/cybersecurity-challenge-expert-tryhackme-609daee55a5a?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=609daee5-5a5a-4ca1-8a7d-8598f18a8a80&src=github-q1-switchers) | micro1 | Remote in 222 countries | $60–$120/hr |  | Dec 18 |
+| [Cybersecurity Challenge Expert (TryHackMe)](https://cyberjobs.cc/jobs/cybersecurity-challenge-expert-tryhackme-609daee55a5a?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=609daee5-5a5a-4ca1-8a7d-8598f18a8a80&src=github-q1-switchers) | micro1 | Remote in 222 countries | $60–$120/hr equivalent, paid per accepted task |  | Dec 18 |
 | [Cryptanalysis Expert](https://cyberjobs.cc/jobs/cryptanalysis-expert-3e7a264b656a?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=3e7a264b-656a-479d-9891-524b77541043&src=github-q1-switchers) | micro1 | Remote in 222 countries |  |  | Dec 14 |
-| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-a262fa36ba04?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=a262fa36-ba04-4edd-bf5a-6eaebcf280b7&src=github-q1-switchers) | micro1 | Remote in 222 countries | $60–$120/hr |  | Dec 11 |
+| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-a262fa36ba04?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=a262fa36-ba04-4edd-bf5a-6eaebcf280b7&src=github-q1-switchers) | micro1 | Remote in 222 countries | $60–$120/hr equivalent, paid per accepted task |  | Dec 11 |
+| [Member of Technical Staff, Vulnerability Researcher](https://cyberjobs.cc/jobs/member-of-technical-staff-vulnerability-researcher-4a519fd151d3?src=github-q1-switchers) · [Tailor resume](https://cyberjobs.cc/cybersecurity-resume-writer?role=4a519fd1-51d3-41be-9cc0-d3b2007e7dd1&src=github-q1-switchers) | micro1 | Remote in 222 countries | $180,000–$250,000/yr |  | Jul 20 |
 
 Missing a job, or found one that has closed? [Tell us](https://cyberjobs.cc/contact?src=github-q1-switchers).
