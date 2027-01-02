@@ -1,6 +1,6 @@
-# Q1 2027 Cybersecurity Career Switcher Jobs (SOC, AppSec, Cloud Security & AI Red-Teaming)
+# Q1 2027 Cybersecurity Career Switcher Jobs (SOC, AppSec, Cloud Security, Pentest & AI Red-Teaming)
 
-2,909 live openings across the four primary Q1 2027 security-career switcher tracks in the United States, Canada, the United Kingdom, Ireland, and Europe, plus paid hourly and per-task AI-security evaluation contracts. Read directly from employer ATS boards and verified hiring feeds, updated twice daily, last on **January 2, 2027**. Closed postings drop automatically.
+3,224 live openings across the primary Q1 2027 security-career switcher tracks in the United States, Canada, the United Kingdom, Ireland, and Europe, plus paid hourly and per-task AI-security evaluation contracts. Read directly from employer ATS boards and verified hiring feeds, updated twice daily, last on **January 2, 2027**. Closed postings drop automatically.
 
 Compare all Q1 tracks, posted salary bands, and job-specific applications on [CyberJobs.cc Q1 2027 Cybersecurity Hiring Hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?src=github-q1-switchers).
 
@@ -9,10 +9,17 @@ Compare all Q1 tracks, posted salary bands, and job-specific applications on [Cy
 | Switcher track | Open roles (US/CA/UK/EU) | Stated annual pay band | Interactive hub | Live RSS |
 | --- | ---: | --- | --- | --- |
 | [SOC & Incident Response](soc-and-ir.md) | 1,214 | $117k–$253k/yr | [SOC hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=soc&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=security-operations) |
-| [Application Security (AppSec)](appsec.md) | 813 | $147k–$300k/yr | [AppSec hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=appsec&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=application-security) |
-| [Cloud Security](cloud-security.md) | 298 | $152k–$296k/yr | [Cloud hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=cloud-security&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=cloud-security) |
+| [Application Security (AppSec)](appsec.md) | 806 | $147k–$303k/yr | [AppSec hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=appsec&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=application-security) |
+| [Cloud Security](cloud-security.md) | 299 | $152k–$296k/yr | [Cloud hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=cloud-security&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=cloud-security) |
+| [Pentest & Offensive Security](pentest-and-offensive.md) | 402 | $140k–$295k/yr | [Pentest & OSCP filter](https://cyberjobs.cc/?work=offensive-security&cert=oscp&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=offensive-security) |
 | [AI Security & Red-Teaming](ai-red-teaming.md) | 722 | $162k–$321k/yr | [AI Security hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=ai-security&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=offensive-security) |
 | [Paid AI-Security Evaluation Contracts](paid-ai-security-contracts.md) | 54 | Hourly / per-task | [Contract evaluator](https://cyberjobs.cc/part-time-cybersecurity-contracts?src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct) |
+
+## Filter live by verified pay, certification & clearance
+
+- **By stated pay**: [All stated-salary roles](https://cyberjobs.cc/?pay=stated&src=github-q1-switchers) · [$150k+/yr openings](https://cyberjobs.cc/?min=150000&src=github-q1-switchers) · [$200k+/yr openings](https://cyberjobs.cc/?min=200000&src=github-q1-switchers)
+- **By certification**: [SOC (CySA+/GIAC/BTL1)](https://cyberjobs.cc/?cert=soc&src=github-q1-switchers) · [OSCP / Pentest](https://cyberjobs.cc/?cert=oscp&src=github-q1-switchers) · [Cloud (AWS/Azure/GCP/CCSP/CKS)](https://cyberjobs.cc/?cert=cloud&src=github-q1-switchers) · [CISSP](https://cyberjobs.cc/?cert=cissp&src=github-q1-switchers) · [Security+](https://cyberjobs.cc/?cert=security-plus&src=github-q1-switchers) · [GRC (CISM/CISA/CRISC)](https://cyberjobs.cc/?cert=grc&src=github-q1-switchers)
+- **By clearance**: [No clearance needed](https://cyberjobs.cc/?clearance=none&src=github-q1-switchers) · [Clearance eligible / sponsored](https://cyberjobs.cc/?clearance=eligible&src=github-q1-switchers) · [Active clearance](https://cyberjobs.cc/?clearance=held&src=github-q1-switchers)
 
 **Clearance or visa** is what the posting itself says. Empty means it says nothing, so ask.
 
@@ -52,14 +59,16 @@ See every contract in [paid-ai-security-contracts.md](paid-ai-security-contracts
 
 ## Newest SOC & IR openings
 
-### United States (840)
+### United States (836)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Program Coordinator - Forensic Simulation](https://cyberjobs.cc/jobs/program-coordinator-forensic-simulation-d348fd55efe8?src=github-q1-switchers) | Texas A&M University | Bryan, TX |  |  | Jan 1 |
 | [2027 Information Security Operations Center Analyst Technical Intern (May and August hire…](https://cyberjobs.cc/jobs/2027-information-security-operations-center-analyst-technical-intern-may-and-80a4548338b4?src=github-q1-switchers) | The Church of Jesus Christ of Latter-da… | Riverton, UT, United States |  |  | Jan 1 |
 | [ACAS Vulnerability Management Analyst (Active Secret Clearance)](https://cyberjobs.cc/jobs/acas-vulnerability-management-analyst-active-secret-clearance-6c06eb3d7505?src=github-q1-switchers) | Digital Global Connectors | McLean, Virginia | $110,000–$130,000/yr | Secret, held already | Dec 31 |
 | [Security Analyst Senior](https://cyberjobs.cc/jobs/security-analyst-senior-f6342bde5265?src=github-q1-switchers) | Elevance Health | IN-INDIANAPOLIS, 220 VIRGINIA AVE |  |  | Dec 31 |
 | [Information Security Analyst Principal](https://cyberjobs.cc/jobs/information-security-analyst-principal-24fb0113c970?src=github-q1-switchers) | GDIT | Remote (Any Location / Remote, United States) | $110,500–$149,500/yr | Public Trust, held already | Dec 31 |
+| [Supervisor Computer Forensic Lab - Anticipated Vacancy](https://cyberjobs.cc/jobs/supervisor-computer-forensic-lab-anticipated-vacancy-6326080634c3?src=github-q1-switchers) | State of Maine | Vassalboro, Maine | $75,088.00–$106,308.80/yr | No visa sponsorship | Dec 31 |
 | [Cyber Analyst](https://cyberjobs.cc/jobs/cyber-analyst-0d4072044ce0?src=github-q1-switchers) | Booz Allen Hamilton | Fort Belvoir, VA | $99,000–$225,000/yr | TS/SCI with polygraph, held already | Dec 30 |
 | [Sr. Consultant CCO - Incident Response](https://cyberjobs.cc/jobs/sr-consultant-cco-incident-response-ebf43b29a138?src=github-q1-switchers) | Cargill | Plymouth, MN +3 more | $110,000–$150,000/yr |  | Dec 30 |
 | [Sr. Consultant, CCO (Incident Response)](https://cyberjobs.cc/jobs/sr-consultant-cco-incident-response-5243c24965a6?src=github-q1-switchers) | Cargill | Plymouth, MN +3 more | $110,000–$150,000/yr |  | Dec 30 |
@@ -74,15 +83,14 @@ See every contract in [paid-ai-security-contracts.md](paid-ai-security-contracts
 | [Senior Cybersecurity Incident Responder](https://cyberjobs.cc/jobs/senior-cybersecurity-incident-responder-7bffc125c8d6?src=github-q1-switchers) | U.S. Bank | Minneapolis, MN; Atlanta +4 more | $123,335–$145,100/yr |  | Dec 30 |
 | [Insider Threat System Analyst - Data Scientist - #977](https://cyberjobs.cc/jobs/insider-threat-system-analyst-data-scientist-977-7f4f903b050c?src=github-q1-switchers) | Allen Integrated Solutions | Springfield, Virginia, United States |  | TS/SCI with polygraph, held already | Dec 29 |
 | [Security Analyst](https://cyberjobs.cc/jobs/security-analyst-237c749d38ef?src=github-q1-switchers) | AnaVation | Quantico, VA | $71536.49–$180817.80/yr | TS/SCI with polygraph, held already | Dec 29 |
-| [Lead Systems Security Analyst](https://cyberjobs.cc/jobs/lead-systems-security-analyst-858cc5fde518?src=github-q1-switchers) | Brown University Health | Remote, United States |  |  | Dec 29 |
-| [Information Security Launch Intern (Summer 2027)](https://cyberjobs.cc/jobs/information-security-launch-intern-summer-2027-0322c10278b0?src=github-q1-switchers) | CrowdStrike | USA - Sunnyvale, CA | $28–$35/hr |  | Dec 29 |
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=soc&src=github-q1-switchers).
 
-### Canada (67)
+### Canada (68)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Linux Security Researcher](https://cyberjobs.cc/jobs/linux-security-researcher-1a5796612fc4?src=github-q1-switchers) | Fortinet | Herzliya, Israel; Burnaby +2 more |  |  | Dec 30 |
 | [Cyber Defense Engineer](https://cyberjobs.cc/jobs/cyber-defense-engineer-cddfe46547dc?src=github-q1-switchers) | BeyondTrust | Remote United States \| Remote Canada |  |  | Dec 23 |
 | [Senior Associate/Cybersecurity & Incident Response (Forensic Services practice)](https://cyberjobs.cc/jobs/senior-associate-cybersecurity-incident-response-forensic-services-practice-6dc9dc0aa2ab?src=github-q1-switchers) | Charles River Associates | Toronto, ON, Canada | CAD 140,000–190,000/yr | Sponsors visas | Dec 22 |
 | [Senior Security Specialist](https://cyberjobs.cc/jobs/senior-security-specialist-e1bba526e55d?src=github-q1-switchers) | eHealth Saskatchewan | Saskatchewan, Canada |  |  | Dec 22 |
@@ -102,15 +110,13 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Security Analyst (H/F)](https://cyberjobs.cc/jobs/security-analyst-h-f-06062c069569?src=github-q1-switchers) | Advens | Montréal, Québec, Canada |  |  | Dec 9 |
 | [Principal Consultant, DFIR, Reactive Services (Unit 42)](https://cyberjobs.cc/jobs/principal-consultant-dfir-reactive-services-unit-42-0813f1a6e519?src=github-q1-switchers) | Palo Alto Networks | Remote (Toronto, Canada; Remote - Canada - Alberta) | CAD 137,600–189,200/yr | No visa sponsorship | Dec 9 |
 | [Expert SIEM - Contrat Permanent F/H/X](https://cyberjobs.cc/jobs/expert-siem-contrat-permanent-f-h-x-68c01cf5ab16?src=github-q1-switchers) | I-TRACING | Montréal, Canada |  |  | Dec 8 |
-| [Cyber Threat and Vulnerability Management Specialist](https://cyberjobs.cc/jobs/cyber-threat-and-vulnerability-management-specialist-ec3c69259557?src=github-q1-switchers) | Tecsys | Montreal, Quebec +3 more |  |  | Dec 7 |
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=soc&src=github-q1-switchers).
 
-### United Kingdom and Ireland (111)
+### United Kingdom and Ireland (110)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Senior Information Security Analyst](https://cyberjobs.cc/jobs/senior-information-security-analyst-ff70f260cdf9?src=github-q1-switchers) | DHL | Milton Keynes, United Kingdom |  |  | Dec 30 |
 | [Senior Security Engineer - Detection & Response (m/f/x)](https://cyberjobs.cc/jobs/senior-security-engineer-detection-response-m-f-x-55a4f7422e2a?src=github-q1-switchers) | FINN | Remote (Europe) | EUR 81,000–94,000/yr |  | Dec 29 |
 | [Senior Security Analyst](https://cyberjobs.cc/jobs/senior-security-analyst-04750b840bcd?src=github-q1-switchers) | tem | Remote (United Kingdom) | GBP 81,650/yr |  | Dec 29 |
 | [Sr. CSIRT Incident Response Engineer](https://cyberjobs.cc/jobs/sr-csirt-incident-response-engineer-1eaf41467c7f?src=github-q1-switchers) | eBay | London |  |  | Dec 28 |
@@ -130,18 +136,21 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Security Engineer, Detection & Automation](https://cyberjobs.cc/jobs/security-engineer-detection-automation-520b02a73ad4?src=github-q1-switchers) | capital.com | Warsaw, Mazowieckie +8 more |  |  | Dec 18 |
 | [Associate OT Security Analyst (UK)](https://cyberjobs.cc/jobs/associate-ot-security-analyst-uk-e3a9362e8045?src=github-q1-switchers) | Dragos | Remote (United Kingdom) |  |  | Dec 18 |
 | [Detection and Response Engineer](https://cyberjobs.cc/jobs/detection-and-response-engineer-4fd2408db92e?src=github-q1-switchers) | Flatiron Health | London office |  |  | Dec 18 |
+| [Senior Consultant \| Cybersecurity - Incident Response](https://cyberjobs.cc/jobs/senior-consultant-cybersecurity-incident-response-39045bc70154?src=github-q1-switchers) | FTI Consulting | London, United Kingdom |  |  | Dec 18 |
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=soc&src=github-q1-switchers).
 
-### Europe (231)
+### Europe (234)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [STAGE PFE 2027 - Analyste SOC (F/H) - Rennes](https://cyberjobs.cc/jobs/stage-pfe-2027-analyste-soc-f-h-rennes-db0f7e40ae61?src=github-q1-switchers) | Advens | Rennes, Bretagne, France |  |  | Dec 30 |
-| [Senior Information Security Analyst](https://cyberjobs.cc/jobs/senior-information-security-analyst-ff70f260cdf9?src=github-q1-switchers) | DHL | Milton Keynes, United Kingdom |  |  | Dec 30 |
+| [Cyber Incident Management – Associate (m/f/d)](https://cyberjobs.cc/jobs/cyber-incident-management-associate-m-f-d-ed7694ef7adb?src=github-q1-switchers) | Baobab Insurance | Berlin, Berlin, Germany |  |  | Dec 30 |
+| [Security Threat Analysis Expert](https://cyberjobs.cc/jobs/security-threat-analysis-expert-38b0c511fe68?src=github-q1-switchers) | ING | Amsterdam, Netherlands |  |  | Dec 30 |
 | [Incident Response Analyst](https://cyberjobs.cc/jobs/incident-response-analyst-00ead2844793?src=github-q1-switchers) | Merck | CZE - Central Bohemian - Prague (IT Riverview) |  |  | Dec 30 |
 | [IT Security Engineer](https://cyberjobs.cc/jobs/it-security-engineer-a1ae2549ee46?src=github-q1-switchers) | Mintos | Rīga, Latvia |  |  | Dec 30 |
 | [CyberSecurity Engineer, SOC Analyst](https://cyberjobs.cc/jobs/cybersecurity-engineer-soc-analyst-e43a8295817c?src=github-q1-switchers) | Mistral AI | Paris |  |  | Dec 30 |
+| [Senior Software and Threat Intelligence Engineer - Detection Engineering](https://cyberjobs.cc/jobs/senior-software-and-threat-intelligence-engineer-detection-engineering-6218dd76a848?src=github-q1-switchers) | SentinelOne | Czech Republic |  |  | Dec 30 |
 | [Senior Software Engineer - Detection Engineering](https://cyberjobs.cc/jobs/senior-software-engineer-detection-engineering-436c7002ef93?src=github-q1-switchers) | SentinelOne | Czech Republic |  |  | Dec 30 |
 | [Security Engineer - Purple team](https://cyberjobs.cc/jobs/security-engineer-purple-team-f295b87c85e2?src=github-q1-switchers) | Alan | Remote (Anywhere in France, Belgium, Spain) |  |  | Dec 29 |
 | [Senior Security Engineer - Detection & Response (m/f/x)](https://cyberjobs.cc/jobs/senior-security-engineer-detection-response-m-f-x-55a4f7422e2a?src=github-q1-switchers) | FINN | Remote (Europe) | EUR 81,000–94,000/yr |  | Dec 29 |
@@ -155,8 +164,6 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Cyber Planner](https://cyberjobs.cc/jobs/cyber-planner-07dc53925c39?src=github-q1-switchers) | CACI | International - Germany | $99,300–$208,600/yr | TS/SCI, held already | Dec 23 |
 | [Senior Detection & Response Engineer (SecOps) (100% Remote within Spain)](https://cyberjobs.cc/jobs/senior-detection-response-engineer-secops-100-remote-within-spain-718a46134a3c?src=github-q1-switchers) | Docplanner | Remote (Barcelona) |  |  | Dec 23 |
 | [SOC Analyst L1](https://cyberjobs.cc/jobs/soc-analyst-l1-561e1efe82d3?src=github-q1-switchers) | ELCA Informatique | Zurich, Switzerland |  |  | Dec 23 |
-| [Senior Subject Matter Expert (f/m/d) Detection Engineering & SOC Automation](https://cyberjobs.cc/jobs/senior-subject-matter-expert-f-m-d-detection-engineering-soc-automation-3bc81125f6d5?src=github-q1-switchers) | IONOS | Revaler Straße 28-31, 10245 Berlin |  |  | Dec 23 |
-| [Senior Subject Matter Expert (f/m/d) Incident Response & Forensics](https://cyberjobs.cc/jobs/senior-subject-matter-expert-f-m-d-incident-response-forensics-abf49135cbb5?src=github-q1-switchers) | IONOS | Revaler Straße 28-31, 10245 Berlin |  |  | Dec 23 |
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=soc&src=github-q1-switchers).
 
@@ -179,7 +186,7 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 
 ## Newest AppSec openings
 
-### United States (551)
+### United States (547)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -192,7 +199,7 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Staff Engineer, Application Security](https://cyberjobs.cc/jobs/staff-engineer-application-security-759b4e22e3b3?src=github-q1-switchers) | Chamberlain Group | Remote - California | $133,783.00–$228,241.50/yr |  | Dec 29 |
 | [Application Security Developer III](https://cyberjobs.cc/jobs/application-security-developer-iii-0925d3788bc9?src=github-q1-switchers) | CareSource | Remote, United States | $94,100–$164,800/yr |  | Dec 28 |
 | [Analyst Lead, Cybersecurity](https://cyberjobs.cc/jobs/analyst-lead-cybersecurity-bcc90fbfc71f?src=github-q1-switchers) | FIS | Brown Deer, WI +5 more |  |  | Dec 27 |
-| [Senior Principal DevSecOps Engineer](https://cyberjobs.cc/jobs/senior-principal-devsecops-engineer-f666a593a4d6?src=github-q1-switchers) | BAE Systems | Fort Wayne, IN, United States | $108,787–$184,937/yr |  | Dec 25 |
+| [Senior DevSecOps Engineer](https://cyberjobs.cc/jobs/senior-devsecops-engineer-c54743ef9c61?src=github-q1-switchers) | BAE Systems | Sterling, VA, United States | $149,603–$254,317/yr |  | Dec 25 |
 | [Senior Software Cyber Security Engineer](https://cyberjobs.cc/jobs/senior-software-cyber-security-engineer-09f278c88020?src=github-q1-switchers) | Seasats | San Diego, California, United States | $170,000–$230,000/yr | Clearance, eligible to obtain; No visa sponsorship | Dec 25 |
 | [1759 - DevSecOps Engineer](https://cyberjobs.cc/jobs/1759-devsecops-engineer-8cd1a42d897e?src=github-q1-switchers) | Sigma Defense | Rome, New York +5 more | $120,000–$130,000/yr | Secret, sponsorship stated | Dec 25 |
 | [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-0fe54a5ae7a3?src=github-q1-switchers) | Baker Tilly | Remote (Chicago, IL +11 more) | $59,200–$86,400/yr |  | Dec 24 |
@@ -206,17 +213,15 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=appsec&src=github-q1-switchers).
 
-### Canada (61)
+### Canada (59)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Staff Software Engineer, Application Security](https://cyberjobs.cc/jobs/staff-software-engineer-application-security-98f29a0c203a?src=github-q1-switchers) | Juniper Square | Remote (Americas (USA or Canada)) | $225,000–$265,000/yr |  | Dec 30 |
-| [Product Security Engineer - Cyber security - IEC 62443](https://cyberjobs.cc/jobs/product-security-engineer-cyber-security-iec-62443-8a75c99a4408?src=github-q1-switchers) | GE Vernova | Markham; Montpellier; Zamudio, Canada | CAD 126,000–176,000/yr |  | Dec 23 |
 | [Intermediate DevSecOps Engineer](https://cyberjobs.cc/jobs/intermediate-devsecops-engineer-63089875ce47?src=github-q1-switchers) | Rival Technologies | Vancouver, BC | CAD 75,000–95,000/yr |  | Dec 23 |
 | [Senior Security Engineer, Customer Identity Security & Anti-Abuse](https://cyberjobs.cc/jobs/senior-security-engineer-customer-identity-security-anti-abuse-d6e310a0d704?src=github-q1-switchers) | Jane | Canada | CAD 128,000–200,000/yr |  | Dec 18 |
 | [Senior Product Security Engineer](https://cyberjobs.cc/jobs/senior-product-security-engineer-e72a680ee5c6?src=github-q1-switchers) | Morningstar | Toronto | CAD 107,000–163,750/yr |  | Dec 18 |
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-89011e308e19?src=github-q1-switchers) | Clutch Technologies | Toronto | CAD 150,000–200,000/yr |  | Dec 17 |
-| [Senior Product Cybersecurity Engineer - Platform Security](https://cyberjobs.cc/jobs/senior-product-cybersecurity-engineer-platform-security-c5c066ce900a?src=github-q1-switchers) | L3Harris | Montreal, QC, Canada |  | Secret, eligible to obtain | Dec 17 |
 | [Application Security Engineer](https://cyberjobs.cc/jobs/application-security-engineer-1ae980e05172?src=github-q1-switchers) | Replicant | Remote (United States) |  |  | Dec 16 |
 | [Application Security Engineer (Mid-level / Senior)](https://cyberjobs.cc/jobs/application-security-engineer-mid-level-senior-38d5a83fd145?src=github-q1-switchers) | Xsolla | Montreal, Baku +2 more |  |  | Dec 16 |
 | [DevSecOps Engineer (Mid-level / Senior)](https://cyberjobs.cc/jobs/devsecops-engineer-mid-level-senior-44e8d0b944f0?src=github-q1-switchers) | Xsolla | Montreal, Baku +4 more |  |  | Dec 16 |
@@ -230,15 +235,16 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Software Engineer III - AI Security Engineer](https://cyberjobs.cc/jobs/software-engineer-iii-ai-security-engineer-c3b17e30152d?src=github-q1-switchers) | TD Bank | Toronto, Ontario | CAD 125,500–154,000/yr |  | Dec 9 |
 | [Information Security Specialist (Application Security Advisory Services)](https://cyberjobs.cc/jobs/information-security-specialist-application-security-advisory-services-c737b8f156cb?src=github-q1-switchers) | TD Bank | Toronto, Ontario | CAD 96,900–136,800/yr |  | Dec 8 |
 | [DevSecOps Engineer \| Protein Metrics](https://cyberjobs.cc/jobs/devsecops-engineer-protein-metrics-13cefa1b9706?src=github-q1-switchers) | Dotmatics | Remote - Canada |  |  | Dec 7 |
+| [Staff Security Engineer - Application Security](https://cyberjobs.cc/jobs/staff-security-engineer-application-security-5efb1d05323d?src=github-q1-switchers) | Faire | Toronto, ON | CAD 190,500–262,000/yr |  | Dec 7 |
+| [Staff Product Security Engineer](https://cyberjobs.cc/jobs/staff-product-security-engineer-8417c064752c?src=github-q1-switchers) | Serve Robotics | Remote (USA (remote)) | $210,000–$250,000/yr |  | Dec 5 |
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=appsec&src=github-q1-switchers).
 
-### United Kingdom and Ireland (94)
+### United Kingdom and Ireland (93)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Application Security Analyst](https://cyberjobs.cc/jobs/application-security-analyst-f42ffbfdc4c2?src=github-q1-switchers) | Thales | Belfast Arnott House |  | No visa sponsorship | Dec 31 |
-| [Senior DevSecOps Engineer (AWS)](https://cyberjobs.cc/jobs/senior-devsecops-engineer-aws-b966a07d30fc?src=github-q1-switchers) | N-iX | Europe; Ukraine |  |  | Dec 30 |
 | [Security Engineer II](https://cyberjobs.cc/jobs/security-engineer-ii-e2faf05d7f59?src=github-q1-switchers) | Zilch | Zilch UK |  |  | Dec 29 |
 | [Application Security Engineer](https://cyberjobs.cc/jobs/application-security-engineer-73f8d9c5b2f9?src=github-q1-switchers) | ARQ | London |  |  | Dec 23 |
 | [Principal Consultant - Supply Chain Security](https://cyberjobs.cc/jobs/principal-consultant-supply-chain-security-0b824bfcb4e2?src=github-q1-switchers) | ControlPlane | Remote and/or London (right to work in UK or EU required) |  |  | Dec 23 |
@@ -257,14 +263,14 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-542b8e71580a?src=github-q1-switchers) | Zopa | London |  |  | Dec 17 |
 | [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-6c5e6bb86229?src=github-q1-switchers) | Business Insider | Belfast, Northern Ireland +3 more | $110,000–$140,000/yr |  | Dec 16 |
 | [DevSecOps Engineer (Mid-level / Senior)](https://cyberjobs.cc/jobs/devsecops-engineer-mid-level-senior-44e8d0b944f0?src=github-q1-switchers) | Xsolla | Montreal, Baku +4 more |  |  | Dec 16 |
+| [Cyber Security Engineer II](https://cyberjobs.cc/jobs/cyber-security-engineer-ii-4a97dea1aea0?src=github-q1-switchers) | Global Payments | LONDON, , UNITED KINGDOM |  |  | Dec 15 |
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=appsec&src=github-q1-switchers).
 
-### Europe (156)
+### Europe (155)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Senior DevSecOps Engineer (AWS)](https://cyberjobs.cc/jobs/senior-devsecops-engineer-aws-b966a07d30fc?src=github-q1-switchers) | N-iX | Europe; Ukraine |  |  | Dec 30 |
 | [Sr. Application Security Engineer](https://cyberjobs.cc/jobs/sr-application-security-engineer-92d00ff5b75d?src=github-q1-switchers) | Gen Digital | CZE - Prague |  |  | Dec 28 |
 | [1759 - DevSecOps Engineer](https://cyberjobs.cc/jobs/1759-devsecops-engineer-8cd1a42d897e?src=github-q1-switchers) | Sigma Defense | Rome, New York +5 more | $120,000–$130,000/yr | Secret, sponsorship stated | Dec 25 |
 | [Application Security Engineer](https://cyberjobs.cc/jobs/application-security-engineer-3617cb218fcc?src=github-q1-switchers) | Thought Machine | Portugal, Lisbon | EUR 50,000–75,000/yr |  | Dec 24 |
@@ -284,6 +290,7 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Staff Software Engineer, Security Platform: Dependency Firewall and Build Security](https://cyberjobs.cc/jobs/staff-software-engineer-security-platform-dependency-firewall-and-build-security-6a46b52f966e?src=github-q1-switchers) | GitLab | Remote, Poland |  |  | Dec 21 |
 | [Ingénieur DEVSECOPS patch automatique Cybersécurité – (H/F)](https://cyberjobs.cc/jobs/ingenieur-devsecops-patch-automatique-cybersecurite-h-f-34fd05b24202?src=github-q1-switchers) | Hitachi | Vélizy-Villacoublay, France |  |  | Dec 21 |
 | [Stage Ingénieur DEVSECOPS auto test de patch Cybersécurité](https://cyberjobs.cc/jobs/stage-ingenieur-devsecops-auto-test-de-patch-cybersecurite-80c4587b0cb0?src=github-q1-switchers) | Hitachi | Vélizy-Villacoublay, France |  |  | Dec 21 |
+| [Senior Product Security Specialist](https://cyberjobs.cc/jobs/senior-product-security-specialist-bb06f209b17e?src=github-q1-switchers) | SAP | Brno, Czechia |  |  | Dec 21 |
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=appsec&src=github-q1-switchers).
 
@@ -355,10 +362,11 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Software Engineer, Security, Cloud](https://cyberjobs.cc/jobs/software-engineer-security-cloud-51c3941be184?src=github-q1-switchers) | Ramp | New York, NY (HQ) | $211,400–$290,600/yr |  | Apr 7 |
 | [DevOps & Security Engineer](https://cyberjobs.cc/jobs/devops-security-engineer-21d818e608b7?src=github-q1-switchers) | Reflow | Remote (Europe) |  |  | Jan 27 |
 
-### United Kingdom and Ireland (27)
+### United Kingdom and Ireland (28)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior DevSecOps Engineer (AWS)](https://cyberjobs.cc/jobs/senior-devsecops-engineer-aws-b966a07d30fc?src=github-q1-switchers) | N-iX | Europe; Ukraine |  |  | Dec 30 |
 | [Senior Associate Security Engineer](https://cyberjobs.cc/jobs/senior-associate-security-engineer-f1d726748b41?src=github-q1-switchers) | Global Payments | LONDON, , UNITED KINGDOM |  |  | Dec 16 |
 | [Sr Associate Security Engineer](https://cyberjobs.cc/jobs/sr-associate-security-engineer-3672a43bb5dd?src=github-q1-switchers) | Global Payments | LONDON, , UNITED KINGDOM |  |  | Dec 16 |
 | [Senior Cloud Network & Security Engineer , Vice President](https://cyberjobs.cc/jobs/senior-cloud-network-security-engineer-vice-president-be7514cc3ff0?src=github-q1-switchers) | State Street | London, England; Krakow +3 more |  |  | Dec 16 |
@@ -378,14 +386,14 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Senior Cloud Security Engineer](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-30eee4820118?src=github-q1-switchers) | PlayStation (Sony Interactive Entertain… | Ireland, Dublin |  |  | Oct 6 |
 | [Lead Cloud Security Software Engineer (Cybersecurity & Technology Controls - Data Managem…](https://cyberjobs.cc/jobs/lead-cloud-security-software-engineer-cybersecurity-technology-controls-data-ded7454eb3d8?src=github-q1-switchers) | JPMorganChase via hackajob | Dublin, Ireland |  |  | Sep 13 |
 | [Lead Security Engineer (Cybersecurity & Technology Controls)](https://cyberjobs.cc/jobs/lead-security-engineer-cybersecurity-technology-controls-da62bf5a9282?src=github-q1-switchers) | JPMorganChase via hackajob | Dublin, Ireland |  |  | Sep 13 |
-| [Senior Cloud Security Engineer (GCP) - Engine by Starling](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-gcp-engine-by-starling-abc21df2170f?src=github-q1-switchers) | Starling Bank | London, England, United Kingdom |  |  | Sep 11 |
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=cloud-security&src=github-q1-switchers).
 
-### Europe (57)
+### Europe (58)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior DevSecOps Engineer (AWS)](https://cyberjobs.cc/jobs/senior-devsecops-engineer-aws-b966a07d30fc?src=github-q1-switchers) | N-iX | Europe; Ukraine |  |  | Dec 30 |
 | [Cloud Security Architect](https://cyberjobs.cc/jobs/cloud-security-architect-015fba1de1d8?src=github-q1-switchers) | Expleo | 1000-001, Lisboa, Portugal |  |  | Dec 28 |
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-9dedc524bbd4?src=github-q1-switchers) | Five9 | Porto, Portugal (Hybrid) |  |  | Dec 28 |
 | [Cloud Security Engineer (Kubernetes)](https://cyberjobs.cc/jobs/cloud-security-engineer-kubernetes-ae02164e9b0a?src=github-q1-switchers) | Five9 | Porto, Portugal (Hybrid) |  |  | Dec 28 |
@@ -405,7 +413,6 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Hosting & Cloud Infrastructure Security Engineer](https://cyberjobs.cc/jobs/hosting-cloud-infrastructure-security-engineer-8620395f1dcc?src=github-q1-switchers) | D-ploy | Remote (Ghent, Flanders, Belgium) |  |  | Dec 15 |
 | [Architecte Cloud GCP / DevSecOps Senior (F/H/X) \| L3 \| Massy](https://cyberjobs.cc/jobs/architecte-cloud-gcp-devsecops-senior-f-h-x-l3-massy-db4717c2950e?src=github-q1-switchers) | Metaline | Massy, France |  |  | Dec 15 |
 | [Expert Cloud GCP / DevSecOps Senior (F/H/X) \| L3 \| Guyancourt](https://cyberjobs.cc/jobs/expert-cloud-gcp-devsecops-senior-f-h-x-l3-guyancourt-39060de12d68?src=github-q1-switchers) | Metaline | Guyancourt, France |  |  | Dec 14 |
-| [Senior Cloud Security Engineer (m/f/d)](https://cyberjobs.cc/jobs/senior-cloud-security-engineer-m-f-d-bdbca23e72b2?src=github-q1-switchers) | epilot | Remote (Köln, Nordrhein-Westfalen, Germany) | EUR 90,000–120,000/yr |  | Dec 10 |
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=cloud-security&src=github-q1-switchers).
 
@@ -417,9 +424,132 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Cloud Engineer](https://cyberjobs.cc/jobs/cloud-engineer-87c2285b5ef1?src=github-q1-switchers) | IXO | Remote in 80 countries | $90–$174/hr |  | Nov 1 |
 | [Cloud Engineer Expert](https://cyberjobs.cc/jobs/cloud-engineer-expert-31ce281482bb?src=github-q1-switchers) | AfterQuery | Remote in 139 countries | $85–$165/hr |  | Aug 27 |
 
+## Newest Pentest & Offensive Security openings
+
+### United States (280)
+
+| Job | Employer | Where | Pay | Clearance or visa | Posted |
+| --- | --- | --- | --- | --- | --- |
+| [Penetration Tester - TS/SCI with Polygraph](https://cyberjobs.cc/jobs/penetration-tester-ts-sci-with-polygraph-a43847fd95c3?src=github-q1-switchers) | GDIT | McLean, VA, US | $193,605–$261,937/yr | TS/SCI with polygraph, held already | Dec 31 |
+| [Vulnerability Researcher](https://cyberjobs.cc/jobs/vulnerability-researcher-08ea2c17d919?src=github-q1-switchers) | Two Six Technologies | Arlington, Virginia | $116,500–$150,000/yr | TS/SCI with polygraph, held already | Dec 30 |
+| [Lead Offensive Security Engineer (Specular)](https://cyberjobs.cc/jobs/lead-offensive-security-engineer-specular-40c628d783a6?src=github-q1-switchers) | Cogent Security | Remote, US | $100,000–$300,000/yr |  | Dec 29 |
+| [Cybersecurity Research Expert - Offensive Security & Vulnerability Research](https://cyberjobs.cc/jobs/cybersecurity-research-expert-offensive-security-vulnerability-research-a057094a256a?src=github-q1-switchers) | Prointegrate | Remote (United States) |  |  | Dec 28 |
+| [Cyber Technical Analyst - Principal (Targeter)](https://cyberjobs.cc/jobs/cyber-technical-analyst-principal-targeter-0fdcea02e0ec?src=github-q1-switchers) | SIXGEN | Other | $150,000–$170,000/yr | TS/SCI with polygraph, held already | Dec 28 |
+| [Vulnerability Researcher](https://cyberjobs.cc/jobs/vulnerability-researcher-43ef270cee55?src=github-q1-switchers) | Two Six Technologies | Arlington, Virginia | $104,563–$156,844/yr | TS/SCI, eligible to obtain | Dec 28 |
+| [Penetration Tester Principal, Cybersecurity](https://cyberjobs.cc/jobs/penetration-tester-principal-cybersecurity-2feee13e7720?src=github-q1-switchers) | FIS | Brown Deer, WI +5 more | $179,470–$305,100/yr |  | Dec 27 |
+| [UAS Red Team Pilot](https://cyberjobs.cc/jobs/uas-red-team-pilot-e29135ef60ca?src=github-q1-switchers) | CACI | Aberdeen Proving Ground, MD, US | $75,200–$158,100/yr | TS/SCI, held already | Dec 23 |
+| [Associate Cyber Simulation and Assessment Engineer (Temporary)](https://cyberjobs.cc/jobs/associate-cyber-simulation-and-assessment-engineer-temporary-6c63b56d6024?src=github-q1-switchers) | Carnegie Mellon Software Engineering In… | Pittsburgh, PA |  | Clearance, eligible to obtain | Dec 23 |
+| [Associate Cyber Simulation and Assessment Engineer (Temporary)](https://cyberjobs.cc/jobs/associate-cyber-simulation-and-assessment-engineer-temporary-19aa906c2bff?src=github-q1-switchers) | Carnegie Mellon University | Pittsburgh, PA |  | Clearance, eligible to obtain | Dec 23 |
+| [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-dcf1e70679d8?src=github-q1-switchers) | Censys | Remote (US/Canada) | $205,000–$250,000/yr |  | Dec 23 |
+| [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-6c80e25e6d2d?src=github-q1-switchers) | Conduct | NYC, US |  |  | Dec 23 |
+| [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-1c28f1cef558?src=github-q1-switchers) | Medeloop | Montréal, Quebec +5 more |  |  | Dec 23 |
+| [Senior Staff Cybersecurity Threat Analyst - Threat Actor Emulation](https://cyberjobs.cc/jobs/senior-staff-cybersecurity-threat-analyst-threat-actor-emulation-e875d08713f1?src=github-q1-switchers) | TJX | Remote (Framingham, MA 01701) | $128,600–$167,200/yr |  | Dec 23 |
+| [Senior Red Team Operator, Applications (CREST Certified)](https://cyberjobs.cc/jobs/senior-red-team-operator-applications-crest-certified-8451890bb36a?src=github-q1-switchers) | Armadin | United Kingdom |  |  | Dec 22 |
+| [Security Researcher](https://cyberjobs.cc/jobs/security-researcher-8f4e101bb1df?src=github-q1-switchers) | BeyondTrust | Remote Canada \| Remote United States |  |  | Dec 22 |
+| [Senior AI/LLM Penetration Tester](https://cyberjobs.cc/jobs/senior-ai-llm-penetration-tester-2e6fb4ead3c6?src=github-q1-switchers) | Bishop Fox | Remote (U.S. Remote) |  | No visa sponsorship | Dec 22 |
+| [Senior Security Researcher](https://cyberjobs.cc/jobs/senior-security-researcher-3f419fd5fe44?src=github-q1-switchers) | Oracle via hackajob | Nashville, United States | $91,400–$187,000/yr |  | Dec 22 |
+| [Senior Vulnerability Researcher / Reverse Engineer](https://cyberjobs.cc/jobs/senior-vulnerability-researcher-reverse-engineer-536b65c794eb?src=github-q1-switchers) | Synergy ECP | Annapolis Junction, MD | $170,000/yr | TS/SCI with polygraph, held already | Dec 22 |
+| [Lead Penetration Tester](https://cyberjobs.cc/jobs/lead-penetration-tester-8885b705d356?src=github-q1-switchers) | Thomson Reuters | United States of America, Eagan +4 more | $118,400–$219,800/yr |  | Dec 22 |
+
+The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/?work=offensive-security&src=github-q1-switchers).
+
+### Canada (13)
+
+| Job | Employer | Where | Pay | Clearance or visa | Posted |
+| --- | --- | --- | --- | --- | --- |
+| [Security Research Engineer](https://cyberjobs.cc/jobs/security-research-engineer-c074067d0061?src=github-q1-switchers) | Fortinet | Tel Aviv, Israel; Burnaby +4 more |  |  | Dec 27 |
+| [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-dcf1e70679d8?src=github-q1-switchers) | Censys | Remote (US/Canada) | $205,000–$250,000/yr |  | Dec 23 |
+| [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-1c28f1cef558?src=github-q1-switchers) | Medeloop | Montréal, Quebec +5 more |  |  | Dec 23 |
+| [Security Researcher](https://cyberjobs.cc/jobs/security-researcher-8f4e101bb1df?src=github-q1-switchers) | BeyondTrust | Remote Canada \| Remote United States |  |  | Dec 22 |
+| [Senior Security Specialist - Cloud Red Team(Global Security)](https://cyberjobs.cc/jobs/senior-security-specialist-cloud-red-team-global-security-a2c124b7ffc2?src=github-q1-switchers) | RBC | 16 YORK ST:TORONTO; 335 8 AVE SW:CALGARY; 120 WESTERN PKY:B… |  |  | Dec 21 |
+| [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-f4de4dae2468?src=github-q1-switchers) | Apollo GraphQL | Remote (US and Canada time zones (remote)) | $210,000–$255,000/yr |  | Dec 17 |
+| [Threat Emulation & Exposure Management (TEEM) Technical Lead (Remote, CAN)](https://cyberjobs.cc/jobs/threat-emulation-exposure-management-teem-technical-lead-remote-can-7d3509544c80?src=github-q1-switchers) | CrowdStrike | Remote (Canada - Remote ON; Canada - Remote NS; Canada - Re… | CAD 160,000–240,000/yr |  | Dec 17 |
+| [Red Team Services Sr. Consultant (Remote, CAN)](https://cyberjobs.cc/jobs/red-team-services-sr-consultant-remote-can-99a652d9c934?src=github-q1-switchers) | CrowdStrike | Remote (Canada - Remote ON; Canada - Remote NS; Canada - Re… | CAD 110,000–170,000/yr |  | Dec 11 |
+| [Principal Consultant, Offensive Security, Proactive Services (Unit 42) - Remote CANADA](https://cyberjobs.cc/jobs/principal-consultant-offensive-security-proactive-services-unit-42-remote-canada-949b7a803b4f?src=github-q1-switchers) | Palo Alto Networks | Remote - Canada - Ontario | CAD 137,600–189,200/yr | No visa sponsorship | Dec 10 |
+| [Resp. sécurité offensive / Offensive Security Lead - Cloud Security & Identity](https://cyberjobs.cc/jobs/resp-securite-offensive-offensive-security-lead-cloud-security-identity-34ab2aaa4a6a?src=github-q1-switchers) | Genetec | Montreal, Quebec, Canada |  |  | Nov 26 |
+| [Senior Engineer - Penetration Testing](https://cyberjobs.cc/jobs/senior-engineer-penetration-testing-2ca4fe882ef2?src=github-q1-switchers) | Finite State | Remote (United States or Canada) |  | Clearance; No visa sponsorship | Oct 9 |
+| [Penetration Tester](https://cyberjobs.cc/jobs/penetration-tester-6f221c286a86?src=github-q1-switchers) | Software Secured | Remote (Ottawa, Ontario, Canada) |  |  | Oct 8 |
+| [Penetration Tester](https://cyberjobs.cc/jobs/penetration-tester-78624883e888?src=github-q1-switchers) | Sprocket Security | Remote |  |  | Jan 16 |
+
+### United Kingdom and Ireland (47)
+
+| Job | Employer | Where | Pay | Clearance or visa | Posted |
+| --- | --- | --- | --- | --- | --- |
+| [Security Researcher - Rapid Response](https://cyberjobs.cc/jobs/security-researcher-rapid-response-50a656d59d11?src=github-q1-switchers) | Censys | Remote (EMEA) | $125,000–$150,000/yr |  | Dec 23 |
+| [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-6c80e25e6d2d?src=github-q1-switchers) | Conduct | NYC, US |  |  | Dec 23 |
+| [Senior Red Team Operator, Applications (CREST Certified)](https://cyberjobs.cc/jobs/senior-red-team-operator-applications-crest-certified-8451890bb36a?src=github-q1-switchers) | Armadin | United Kingdom |  |  | Dec 22 |
+| [Senior Offensive Security Engineer](https://cyberjobs.cc/jobs/senior-offensive-security-engineer-1f7eb63c520c?src=github-q1-switchers) | capital.com | Warsaw, Mazowieckie +9 more |  |  | Dec 17 |
+| [Senior Penetration Tester – Offensive Security Automation & AI](https://cyberjobs.cc/jobs/senior-penetration-tester-offensive-security-automation-ai-15a9eb1167df?src=github-q1-switchers) | London Stock Exchange Group | Remote (United Kingdom - Home Based; ROU-Bucharest-Iuliu Ma… |  |  | Dec 17 |
+| [Hybrid Pentester](https://cyberjobs.cc/jobs/hybrid-pentester-fdcd25447f9e?src=github-q1-switchers) | Aikido Security | Ghent, Oost-Vlaanderen +5 more |  |  | Dec 12 |
+| [Senior Offensive Security Engineer](https://cyberjobs.cc/jobs/senior-offensive-security-engineer-c6e510a4749b?src=github-q1-switchers) | Ivanti | Remote (EMEA) |  |  | Dec 11 |
+| [Security Researcher - Mobile Security & Reverse Engineering](https://cyberjobs.cc/jobs/security-researcher-mobile-security-reverse-engineering-5b226a5b0fd9?src=github-q1-switchers) | Guardsquare | Gent, East Flanders +9 more |  |  | Dec 10 |
+| [Offensive Security Delivery Coordinator (Hive Attack Coordinator) UK & US](https://cyberjobs.cc/jobs/offensive-security-delivery-coordinator-hive-attack-coordinator-uk-us-7e7ab86c4078?src=github-q1-switchers) | CovertSwarm | Remote (United Kingdom) |  |  | Dec 8 |
+| [Principal Consultant, Offensive Security](https://cyberjobs.cc/jobs/principal-consultant-offensive-security-15b531adca8f?src=github-q1-switchers) | Palo Alto Networks | Remote - Australia |  | No visa sponsorship | Dec 7 |
+| [Offensive Security Engineer](https://cyberjobs.cc/jobs/offensive-security-engineer-3ca63bb5b260?src=github-q1-switchers) | Eneba | Remote (Europe) |  |  | Dec 4 |
+| [Security Engineer, Offensive Security](https://cyberjobs.cc/jobs/security-engineer-offensive-security-2cd4c482296d?src=github-q1-switchers) | Fluidstack | San Francisco, CA | $224,000–$275,000/yr |  | Dec 4 |
+| [Security Engineer, Penetration Testing (Europe)](https://cyberjobs.cc/jobs/security-engineer-penetration-testing-europe-84afa9573288?src=github-q1-switchers) | Calif | Remote, Europe |  |  | Dec 1 |
+| [Cyber Vulnerability Researcher](https://cyberjobs.cc/jobs/cyber-vulnerability-researcher-20e58204bf56?src=github-q1-switchers) | BAE Systems Digital Intelligence via ha… | Gloucester, United Kingdom |  | Clearance | Nov 27 |
+| [Red Team Operator](https://cyberjobs.cc/jobs/red-team-operator-7ca20dec47a4?src=github-q1-switchers) | CoreTech Security via hackajob | Cheltenham, United Kingdom |  | Clearance, eligible to obtain | Nov 27 |
+| [Penetration Tester / Security Testing Consultant](https://cyberjobs.cc/jobs/penetration-tester-security-testing-consultant-939bbce2f488?src=github-q1-switchers) | BAE Systems Digital Intelligence via ha… | Remote (Frimley, United Kingdom) |  |  | Nov 25 |
+| [Penetration Tester](https://cyberjobs.cc/jobs/penetration-tester-902a732ab3c5?src=github-q1-switchers) | Rhymetec | Remote - London |  | No visa sponsorship | Nov 25 |
+| [Security Testing Consultant (Penetration Tester) Hybrid](https://cyberjobs.cc/jobs/security-testing-consultant-penetration-tester-hybrid-c68cbf13c53f?src=github-q1-switchers) | BAE Systems Digital Intelligence via ha… | Frimley, United Kingdom |  | Clearance, eligible to obtain | Nov 24 |
+| [Senior/Principal Offensive Security Engineer](https://cyberjobs.cc/jobs/senior-principal-offensive-security-engineer-ae84f8c6420b?src=github-q1-switchers) | HSBC via hackajob | Sheffield, United Kingdom |  |  | Nov 23 |
+| [Product Security Engineer -- AI Driven Vulnerability Research - Cork, Ireland](https://cyberjobs.cc/jobs/product-security-engineer-ai-driven-vulnerability-research-cork-ireland-2b2ad0d60236?src=github-q1-switchers) | Qualcomm | Cork, Ireland |  | Sponsors visas | Nov 20 |
+
+The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/?work=offensive-security&src=github-q1-switchers).
+
+### Europe (71)
+
+| Job | Employer | Where | Pay | Clearance or visa | Posted |
+| --- | --- | --- | --- | --- | --- |
+| [Senior Product Security Test Engineer - Ethical Hacker](https://cyberjobs.cc/jobs/senior-product-security-test-engineer-ethical-hacker-2a5a98d00016?src=github-q1-switchers) | Rockwell Automation | Katowice, Poland |  |  | Dec 30 |
+| [Browser Vulnerability Specialist](https://cyberjobs.cc/jobs/browser-vulnerability-specialist-6adc590335ac?src=github-q1-switchers) | Dataflow Security | Remote (Bassano del Grappa, Vicenza +5 more) |  |  | Dec 29 |
+| [Web Application Vulnerability Specialist](https://cyberjobs.cc/jobs/web-application-vulnerability-specialist-5ed082b0d26a?src=github-q1-switchers) | Dataflow Security | Remote (Bassano del Grappa, Vicenza +5 more) |  |  | Dec 29 |
+| [Security Researcher - Rapid Response](https://cyberjobs.cc/jobs/security-researcher-rapid-response-50a656d59d11?src=github-q1-switchers) | Censys | Remote (EMEA) | $125,000–$150,000/yr |  | Dec 23 |
+| [Security Engineer - Penetration Tester](https://cyberjobs.cc/jobs/security-engineer-penetration-tester-72650ddb82a3?src=github-q1-switchers) | Ebury | León |  |  | Dec 23 |
+| [Senior Associate, Offensive Security](https://cyberjobs.cc/jobs/senior-associate-offensive-security-45ae25772388?src=github-q1-switchers) | Pfizer | Greece-Thessaloniki Chortiatis |  |  | Dec 22 |
+| [Continuous Testing Security Consultant](https://cyberjobs.cc/jobs/continuous-testing-security-consultant-0dbd0896d6d0?src=github-q1-switchers) | Inspectiv | Remote - Bulgaria | $100,000–$130,000/yr |  | Dec 21 |
+| [Security Engineer – Offensive Automation & WAF (m/f/d)](https://cyberjobs.cc/jobs/security-engineer-offensive-automation-waf-m-f-d-eceed18ac8d7?src=github-q1-switchers) | AUTO1 Group | HQ Berlin - Bergmannstr 214\|Bergmannstr, 72\|10961\|Berlin\|Ge… |  |  | Dec 18 |
+| [Offensive Security Engineer (f/m/div)](https://cyberjobs.cc/jobs/offensive-security-engineer-f-m-div-1e1c35b2db5e?src=github-q1-switchers) | Infineon Technologies | Porto, Porto District, Portugal |  |  | Dec 18 |
+| [Senior Offensive Security Engineer](https://cyberjobs.cc/jobs/senior-offensive-security-engineer-1f7eb63c520c?src=github-q1-switchers) | capital.com | Warsaw, Mazowieckie +9 more |  |  | Dec 17 |
+| [Senior Penetration Tester – Offensive Security Automation & AI](https://cyberjobs.cc/jobs/senior-penetration-tester-offensive-security-automation-ai-15a9eb1167df?src=github-q1-switchers) | London Stock Exchange Group | Remote (United Kingdom - Home Based; ROU-Bucharest-Iuliu Ma… |  |  | Dec 17 |
+| [Security Researcher](https://cyberjobs.cc/jobs/security-researcher-30261434ffd0?src=github-q1-switchers) | Cohere | Prague |  |  | Dec 16 |
+| [Mobile Security Analyst (all genders) - Bug Bounty](https://cyberjobs.cc/jobs/mobile-security-analyst-all-genders-bug-bounty-22807567a7c1?src=github-q1-switchers) | Common Codes | Remote (Berlin, Berlin, Germany) |  |  | Dec 15 |
+| [Medior+ Mobiele & Webapplicatie pentester Amsterdam \| Fulltime \| Hybride](https://cyberjobs.cc/jobs/medior-mobiele-webapplicatie-pentester-amsterdam-fulltime-hybride-8b9ebd191d07?src=github-q1-switchers) | Securify | Amsterdam, Noord-Holland, Netherlands |  |  | Dec 15 |
+| [Offensive Security Specialist (m/f/d)](https://cyberjobs.cc/jobs/offensive-security-specialist-m-f-d-47c45005e5e6?src=github-q1-switchers) | Hapag-Lloyd | Hamburg, Germany |  |  | Dec 14 |
+| [Security Engineer (all genders)](https://cyberjobs.cc/jobs/security-engineer-all-genders-c75224de8abe?src=github-q1-switchers) | Lio | Munich Office |  |  | Dec 14 |
+| [Junior Cyber Security Specialist I Networking Solutions](https://cyberjobs.cc/jobs/junior-cyber-security-specialist-i-networking-solutions-b73602004c96?src=github-q1-switchers) | Teltonika | Kaunas, Kaunas City Municipality, Lithuania |  |  | Dec 14 |
+| [Hybrid Pentester](https://cyberjobs.cc/jobs/hybrid-pentester-fdcd25447f9e?src=github-q1-switchers) | Aikido Security | Ghent, Oost-Vlaanderen +5 more |  |  | Dec 12 |
+| [Senior Offensive Security Engineer](https://cyberjobs.cc/jobs/senior-offensive-security-engineer-c6e510a4749b?src=github-q1-switchers) | Ivanti | Remote (EMEA) |  |  | Dec 11 |
+| [Sr. Database Security Engineer, RDS Red Team](https://cyberjobs.cc/jobs/sr-database-security-engineer-rds-red-team-b6be85d472cf?src=github-q1-switchers) | Amazon | Madrid, Spain |  |  | Dec 10 |
+
+The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/?work=offensive-security&src=github-q1-switchers).
+
+### Jobs spanning all four regions (17)
+
+| Job | Employer | Where | Pay | Clearance or visa | Posted |
+| --- | --- | --- | --- | --- | --- |
+| [AI Red Team Engineer](https://cyberjobs.cc/jobs/ai-red-team-engineer-5f05719fd120?src=github-q1-switchers) | White Circle | Remote (Global) |  |  | Dec 29 |
+| [Cybersecurity Challenge Expert](https://cyberjobs.cc/jobs/cybersecurity-challenge-expert-2632dc99d61a?src=github-q1-switchers) | Prointegrate | Remote (United States; United Kingdom; Canada; New Zealand;… |  |  | Dec 19 |
+| [Cybersecurity Challenge Expert (TryHackMe)](https://cyberjobs.cc/jobs/cybersecurity-challenge-expert-tryhackme-609daee55a5a?src=github-q1-switchers) | micro1 | Remote in 222 countries | $60–$120/hr equivalent, paid per accepted task |  | Dec 18 |
+| [Cryptanalysis Expert](https://cyberjobs.cc/jobs/cryptanalysis-expert-3e7a264b656a?src=github-q1-switchers) | micro1 | Remote in 222 countries |  |  | Dec 14 |
+| [Vulnerability Researcher / CTF Player](https://cyberjobs.cc/jobs/vulnerability-researcher-ctf-player-b26ae0c38906?src=github-q1-switchers) | AfterQuery | Remote in 139 countries | $180/approved task |  | Dec 8 |
+| [Senior AI Security Engineer, LLM Vulnerability](https://cyberjobs.cc/jobs/senior-ai-security-engineer-llm-vulnerability-a4d198bf0a19?src=github-q1-switchers) | Applied Work | Remote (worldwide) |  |  | Dec 4 |
+| [Redteam Attack Researcher](https://cyberjobs.cc/jobs/redteam-attack-researcher-3754923e8911?src=github-q1-switchers) | FAR.AI | Remote (International) | $40–$60/hr |  | Dec 2 |
+| [Security Researcher (Research Coding Tasks)](https://cyberjobs.cc/jobs/security-researcher-research-coding-tasks-5a997d8ccbbe?src=github-q1-switchers) | AfterQuery | Remote in 139 countries | $50/hr |  | Oct 29 |
+| [Fenrir Security Researcher](https://cyberjobs.cc/jobs/fenrir-security-researcher-2a7317c3a51c?src=github-q1-switchers) | AfterQuery | Remote in 139 countries | $100/hr |  | Jul 13 |
+| [Cybersecurity Expert](https://cyberjobs.cc/jobs/cybersecurity-expert-7fb09ddc5556?src=github-q1-switchers) | AfterQuery | Remote in 139 countries |  |  | May 26 |
+| [Jailbreaking Lead, Red Team](https://cyberjobs.cc/jobs/jailbreaking-lead-red-team-d65ddce85656?src=github-q1-switchers) | FAR.AI | Remote (International) | $225,000–$350,000/yr |  | May 13 |
+| [Vulnerability Researcher](https://cyberjobs.cc/jobs/vulnerability-researcher-ada9efdb7d78?src=github-q1-switchers) | Magnet Forensics | Remote (United States) |  |  | Jan 20 |
+| [Web Security Researcher](https://cyberjobs.cc/jobs/web-security-researcher-caa1bae6e134?src=github-q1-switchers) | Dataflow Security | Remote and/or Office based |  |  | Aug 31 |
+| [Bug Bounty Security Researcher](https://cyberjobs.cc/jobs/bug-bounty-security-researcher-78c9b70e6882?src=github-q1-switchers) | Inspectiv | Remote - Any Country |  |  | Jul 17 |
+| [Senior Offensive Security Engineer](https://cyberjobs.cc/jobs/senior-offensive-security-engineer-6c74370ba34c?src=github-q1-switchers) | Offchain Labs | Remote |  |  | May 23 |
+| [I Want to Work in Vulnerability Research & Exploit Engineering](https://cyberjobs.cc/jobs/i-want-to-work-in-vulnerability-research-exploit-engineering-97c676920bdc?src=github-q1-switchers) | Magnet Forensics | TBD |  |  | Sep 26 |
+| [Blockchain Security Researcher](https://cyberjobs.cc/jobs/blockchain-security-researcher-fb470f1a5581?src=github-q1-switchers) | OpenZeppelin | Remote - Worldwide |  |  | Jan 6 |
+
 ## Newest AI Security & Red-Teaming openings
 
-### United States (532)
+### United States (530)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -431,9 +561,9 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-0c18c2b94843?src=github-q1-switchers) | First Resonance | Los Angeles | $150,000–$180,000/yr |  | Dec 29 |
 | [Senior Security Engineer, Product](https://cyberjobs.cc/jobs/senior-security-engineer-product-7cb5deeb9e95?src=github-q1-switchers) | Payabli | Remote (United States) |  |  | Dec 29 |
 | [AI Agent Abuse Prevention – Principal Security Engineer](https://cyberjobs.cc/jobs/ai-agent-abuse-prevention-principal-security-engineer-ca23b2aaf894?src=github-q1-switchers) | Zendesk | Remote, Texas +5 more | $200,000–$300,000/yr |  | Dec 29 |
+| [AI Engineer (Security)](https://cyberjobs.cc/jobs/ai-engineer-security-428d1385d85e?src=github-q1-switchers) | Bridgeway Benefit Technologies | Remote (Tampa, Fl) |  |  | Dec 28 |
 | [Principal Security Architect](https://cyberjobs.cc/jobs/principal-security-architect-63145b0a5671?src=github-q1-switchers) | Engine | Remote - US | $210,800–$248,000/yr |  | Dec 28 |
 | [Analyst Lead, Cybersecurity](https://cyberjobs.cc/jobs/analyst-lead-cybersecurity-bcc90fbfc71f?src=github-q1-switchers) | FIS | Brown Deer, WI +5 more |  |  | Dec 27 |
-| [Software Engineer, IAM AI](https://cyberjobs.cc/jobs/software-engineer-iam-ai-2ed2aa950387?src=github-q1-switchers) | Lowe's | Charlotte, NC, United States |  |  | Dec 26 |
 | [Chief Information Security Officer](https://cyberjobs.cc/jobs/chief-information-security-officer-7d7f98497bca?src=github-q1-switchers) | Battelle | Columbus, OH, United States | $225,000–$279,000/yr | TS/SCI, eligible to obtain | Dec 25 |
 | [Security Operations & Detection Engineer (SecOps) – AI Cloud](https://cyberjobs.cc/jobs/security-operations-detection-engineer-secops-ai-cloud-04f4f3dd8bfa?src=github-q1-switchers) | Bitdeer Technologies Group | Los Angeles, California +3 more | $150,000–$200,000/yr |  | Dec 25 |
 | [Security AI Engineer](https://cyberjobs.cc/jobs/security-ai-engineer-4ae3838e838d?src=github-q1-switchers) | Crowe | Remote (Chicago, IL +7 more) | $106,000–$217,000/yr | No visa sponsorship | Dec 25 |
@@ -500,7 +630,7 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=ai-security&src=github-q1-switchers).
 
-### Europe (103)
+### Europe (104)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -520,17 +650,18 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Senior Application Security Engineer](https://cyberjobs.cc/jobs/senior-application-security-engineer-5eddb844bd7a?src=github-q1-switchers) | Nabla | Paris office |  |  | Dec 17 |
 | [Senior Cyber Security Engineer (DevSecOps)](https://cyberjobs.cc/jobs/senior-cyber-security-engineer-devsecops-c43ab0177572?src=github-q1-switchers) | QOCO Systems | Espoo, Finland |  |  | Dec 17 |
 | [Application Security Expert](https://cyberjobs.cc/jobs/application-security-expert-6ea2557fc020?src=github-q1-switchers) | SD Worx | Antwerpen, Belgium; Milano +5 more |  |  | Dec 16 |
+| [Cybersecurity Expert – AI & Information Security](https://cyberjobs.cc/jobs/cybersecurity-expert-ai-information-security-bee10ab190b5?src=github-q1-switchers) | Cronos Europa | Bruxelles, Belgium |  |  | Dec 15 |
 | [Engineering Cyber Security & AI Deployment Manager (m/f/d)](https://cyberjobs.cc/jobs/engineering-cyber-security-ai-deployment-manager-m-f-d-3c26d4f18ee1?src=github-q1-switchers) | Thales | DITZINGEN SRA OME |  |  | Dec 14 |
 | [Specialist Systems Engineer - AI Security](https://cyberjobs.cc/jobs/specialist-systems-engineer-ai-security-dbf688ca0708?src=github-q1-switchers) | Fortinet | Remote (Germany) |  |  | Dec 11 |
 | [Staff Security Engineer](https://cyberjobs.cc/jobs/staff-security-engineer-da2f71dbe604?src=github-q1-switchers) | Rho | Remote (Poland - Remote) |  |  | Dec 11 |
-| [Senior Application Security Engineer](https://cyberjobs.cc/jobs/senior-application-security-engineer-21512ee549f6?src=github-q1-switchers) | Shopfully | Italy; Spain |  |  | Dec 11 |
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=ai-security&src=github-q1-switchers).
 
-### Jobs spanning all four regions (9)
+### Jobs spanning all four regions (10)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [AI Red Team Engineer](https://cyberjobs.cc/jobs/ai-red-team-engineer-5f05719fd120?src=github-q1-switchers) | White Circle | Remote (Global) |  |  | Dec 29 |
 | [Staff Security Engineer, Agentic](https://cyberjobs.cc/jobs/staff-security-engineer-agentic-be790a297ac9?src=github-q1-switchers) | DuckDuckGo | Remote | $239,033/yr |  | Dec 18 |
 | [Senior AI Security Engineer, LLM Vulnerability](https://cyberjobs.cc/jobs/senior-ai-security-engineer-llm-vulnerability-a4d198bf0a19?src=github-q1-switchers) | Applied Work | Remote (worldwide) |  |  | Dec 4 |
 | [Senior Security Engineer, Detection and Response](https://cyberjobs.cc/jobs/senior-security-engineer-detection-and-response-3d4fb344ce24?src=github-q1-switchers) | Docker | Remote (England) | $199,150–$284,500/yr | No visa sponsorship | Dec 3 |
