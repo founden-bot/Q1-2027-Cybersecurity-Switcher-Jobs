@@ -1,6 +1,6 @@
 # AI Security, LLM Security & Red-Teaming Jobs (Q1 2027)
 
-721 jobs open AI security engineering, LLM vulnerability research, and adversarial red-teaming roles. Updated **January 1, 2027**. [Back to README](README.md) · [Filter interactively on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=ai-security&src=github-q1-switchers) · [Subscribe by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=offensive-security).
+722 jobs open AI security engineering, LLM vulnerability research, and adversarial red-teaming roles. Updated **January 2, 2027**. [Back to README](README.md) · [Filter interactively on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=ai-security&src=github-q1-switchers) · [Subscribe by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=offensive-security).
 
 **Clearance or visa** is what the posting itself says. Empty means it says nothing, so ask.
 
@@ -263,7 +263,7 @@ The newest 120 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Staff/Principal Software Engineer (AI Security)](https://cyberjobs.cc/jobs/staff-principal-software-engineer-ai-security-4553ad493a23?src=github-q1-switchers) | Cyberhaven | Remote (Bangalore) |  |  | Jul 23 |
 | [Senior Platform Security Engineer - AI Resilience & Security Enhancements (Contract)](https://cyberjobs.cc/jobs/senior-platform-security-engineer-ai-resilience-security-enhancements-contract-a2a8fbb52e0f?src=github-q1-switchers) | Form3 | Remote (100% Remote (Europe\*)) |  |  | Jul 14 |
 
-## Europe (102)
+## Europe (103)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -359,6 +359,7 @@ The newest 120 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc
 | [Security Engineer](https://cyberjobs.cc/jobs/security-engineer-3f04e3bf076b?src=github-q1-switchers) | YGO | Remote (Potsdam, Brandenburg) |  |  | Oct 1 |
 | [IT Administrator - AI & Cybersecurity](https://cyberjobs.cc/jobs/it-administrator-ai-cybersecurity-82732cedcbfe?src=github-q1-switchers) | Voodoo | Paris |  |  | Sep 28 |
 | [Lead Security Engineer (m/w/d)](https://cyberjobs.cc/jobs/lead-security-engineer-m-w-d-dacf976d0949?src=github-q1-switchers) | Recare | Remote (Berlin, Berlin, Germany) |  |  | Sep 24 |
+| [Senior Enterprise Architect (AI and Frontier Security)](https://cyberjobs.cc/jobs/senior-enterprise-architect-ai-and-frontier-security-de73964aa06e?src=github-q1-switchers) | Akamai | Remote (Poland) |  |  | Sep 15 |
 | [Offensive Security Engineer - EMEA](https://cyberjobs.cc/jobs/offensive-security-engineer-emea-006d250caf60?src=github-q1-switchers) | ClickHouse | Remote (EMEA) |  |  | Aug 3 |
 | [Staff/Principal Software Engineer (AI Security)](https://cyberjobs.cc/jobs/staff-principal-software-engineer-ai-security-4553ad493a23?src=github-q1-switchers) | Cyberhaven | Remote (Bangalore) |  |  | Jul 23 |
 | [Senior Platform Security Engineer - AI Resilience & Security Enhancements (Contract)](https://cyberjobs.cc/jobs/senior-platform-security-engineer-ai-resilience-security-enhancements-contract-a2a8fbb52e0f?src=github-q1-switchers) | Form3 | Remote (100% Remote (Europe\*)) |  |  | Jul 14 |

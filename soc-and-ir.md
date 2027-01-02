@@ -1,10 +1,10 @@
 # SOC Analyst & Incident Response Jobs (Q1 2027)
 
-1,219 jobs open security operations, SOC analyst, detection engineering, and incident response roles. Updated **January 1, 2027**. [Back to README](README.md) · [Filter interactively on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=soc&src=github-q1-switchers) · [Subscribe by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=security-operations).
+1,214 jobs open security operations, SOC analyst, detection engineering, and incident response roles. Updated **January 2, 2027**. [Back to README](README.md) · [Filter interactively on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=soc&src=github-q1-switchers) · [Subscribe by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=security-operations).
 
 **Clearance or visa** is what the posting itself says. Empty means it says nothing, so ask.
 
-## United States (845)
+## United States (840)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -51,7 +51,6 @@
 | [Senior Security Operations Center ( SOC ) Analyst - Level 2](https://cyberjobs.cc/jobs/senior-security-operations-center-soc-analyst-level-2-5dd813ac668b?src=github-q1-switchers) | CVS Health | Remote (Work At Home-Texas; Work At Home-Idaho; Work At Hom… | $64,890–$173,040/yr |  | Dec 27 |
 | [Information Security Analyst III - Cybersecurity Incident Response Team (CSIRT)](https://cyberjobs.cc/jobs/information-security-analyst-iii-cybersecurity-incident-response-team-csirt-c4af484ffc4e?src=github-q1-switchers) | Frost Bank | San Antonio, TX, United States |  |  | Dec 27 |
 | [Senior Specialist - Cyber Security Incident Response](https://cyberjobs.cc/jobs/senior-specialist-cyber-security-incident-response-b5a56c03726b?src=github-q1-switchers) | Marsh McLennan | Phoenix, AZ, United States |  |  | Dec 27 |
-| [Cyber Security Analyst](https://cyberjobs.cc/jobs/cyber-security-analyst-b861d34144fe?src=github-q1-switchers) | BAE Systems | Sterling, VA, United States | $149,603–$254,317/yr |  | Dec 26 |
 | [Security Operations & Detection Engineer (SecOps) – AI Cloud](https://cyberjobs.cc/jobs/security-operations-detection-engineer-secops-ai-cloud-04f4f3dd8bfa?src=github-q1-switchers) | Bitdeer Technologies Group | Los Angeles, California +3 more | $150,000–$200,000/yr |  | Dec 25 |
 | [IT Security Analyst I](https://cyberjobs.cc/jobs/it-security-analyst-i-4f488f9f296f?src=github-q1-switchers) | Sprouts Farmers Market | Phoenix, AZ, United States |  |  | Dec 25 |
 | [IS Security Sr Analyst](https://cyberjobs.cc/jobs/is-security-sr-analyst-f7203dfe1110?src=github-q1-switchers) | Zimmer Biomet | Austin, TX, United States | $100,000–$130,000/yr |  | Dec 25 |
@@ -124,10 +123,11 @@
 | [Senior Enterprise Incident Response Advisor](https://cyberjobs.cc/jobs/senior-enterprise-incident-response-advisor-163d3cdf8e65?src=github-q1-switchers) | Vanguard | Malvern, PA |  | No visa sponsorship | Dec 22 |
 | [Security Engineer, Detection and Response](https://cyberjobs.cc/jobs/security-engineer-detection-and-response-337062e5b6a0?src=github-q1-switchers) | Baseten | Remote | $200,000–$300,000/yr |  | Dec 21 |
 | [Experienced Product Security Event Detection Engineer](https://cyberjobs.cc/jobs/experienced-product-security-event-detection-engineer-f58fdb03f446?src=github-q1-switchers) | Boeing | USA - Seattle, WA; USA - Everett, WA | $137,700–$186,300/yr | Clearance, held already; No visa sponsorship | Dec 21 |
-| [Cloud Cybersecurity Incident Response Analyst, Mid](https://cyberjobs.cc/jobs/cloud-cybersecurity-incident-response-analyst-mid-ff1131d710fc?src=github-q1-switchers) | Booz Allen Hamilton | McLean, VA | $62,000–$141,000/yr |  | Dec 21 |
-| [Cloud Cybersecurity Incident Response Analyst, Senior](https://cyberjobs.cc/jobs/cloud-cybersecurity-incident-response-analyst-senior-6096b67d9cd4?src=github-q1-switchers) | Booz Allen Hamilton | McLean, VA | $86,800–$198,000/yr |  | Dec 21 |
 | [Security Operations Analyst](https://cyberjobs.cc/jobs/security-operations-analyst-d508bd352602?src=github-q1-switchers) | Booz Allen Hamilton | Hampton, VA | $99,000–$225,000/yr | Secret, held already | Dec 21 |
 | [Senior Incident Response Analyst](https://cyberjobs.cc/jobs/senior-incident-response-analyst-d4ac7ff33bb0?src=github-q1-switchers) | Coalition | Any location, United States | $120,000/yr |  | Dec 21 |
+| [IA/Cyber Security Analyst Senior](https://cyberjobs.cc/jobs/ia-cyber-security-analyst-senior-4f745eab6c5f?src=github-q1-switchers) | GDIT | Fort Huachuca, AZ, US | $97,750–$132,250/yr | Secret, held already | Dec 21 |
+| [SOC Analyst - Newton, MA](https://cyberjobs.cc/jobs/soc-analyst-newton-ma-0ada5a927079?src=github-q1-switchers) | Motion Recruitment | Newton, MA, United States |  |  | Dec 21 |
+| [(Cyber) Incident Management Analyst - 1st Shift](https://cyberjobs.cc/jobs/cyber-incident-management-analyst-1st-shift-b07dcae1c809?src=github-q1-switchers) | Nightwing via hackajob | Arlington, United States | $77,000–$163,000/yr | TS/SCI, held already | Dec 21 |
 
 The newest 120 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=soc&src=github-q1-switchers).
 

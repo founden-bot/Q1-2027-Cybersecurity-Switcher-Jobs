@@ -1,6 +1,6 @@
 # Paid AI-Security & Cybersecurity Evaluation Contracts (Q1 2027)
 
-54 open hourly and per-task expert contracts across AI security labs and evaluation networks (AfterQuery, Applied Work, Mercor, Turing, Terac, IXO, SuperAnnotate, Sovrano AI, and micro1). Updated **January 1, 2027**. [Back to README](README.md) · [Compare weekly commitments on CyberJobs.cc](https://cyberjobs.cc/part-time-cybersecurity-contracts?src=github-q1-switchers) · [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct).
+54 open hourly and per-task expert contracts across AI security labs and evaluation networks (AfterQuery, Applied Work, Mercor, Turing, Terac, IXO, SuperAnnotate, Sovrano AI, and micro1). Updated **January 2, 2027**. [Back to README](README.md) · [Compare weekly commitments on CyberJobs.cc](https://cyberjobs.cc/part-time-cybersecurity-contracts?src=github-q1-switchers) · [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct).
 
 Non-micro1 labs and specialist evaluation networks are listed first so engineers can compare rates and eligibility across multiple paying platforms.
 

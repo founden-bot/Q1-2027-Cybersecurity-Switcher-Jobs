@@ -1,6 +1,6 @@
 # Q1 2027 Cybersecurity Career Switcher Jobs (SOC, AppSec, Cloud Security & AI Red-Teaming)
 
-2,915 live openings across the four primary Q1 2027 security-career switcher tracks in the United States, Canada, the United Kingdom, Ireland, and Europe, plus paid hourly and per-task AI-security evaluation contracts. Read directly from employer ATS boards and verified hiring feeds, updated twice daily, last on **January 1, 2027**. Closed postings drop automatically.
+2,909 live openings across the four primary Q1 2027 security-career switcher tracks in the United States, Canada, the United Kingdom, Ireland, and Europe, plus paid hourly and per-task AI-security evaluation contracts. Read directly from employer ATS boards and verified hiring feeds, updated twice daily, last on **January 2, 2027**. Closed postings drop automatically.
 
 Compare all Q1 tracks, posted salary bands, and job-specific applications on [CyberJobs.cc Q1 2027 Cybersecurity Hiring Hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?src=github-q1-switchers).
 
@@ -8,10 +8,10 @@ Compare all Q1 tracks, posted salary bands, and job-specific applications on [Cy
 
 | Switcher track | Open roles (US/CA/UK/EU) | Stated annual pay band | Interactive hub | Live RSS |
 | --- | ---: | --- | --- | --- |
-| [SOC & Incident Response](soc-and-ir.md) | 1,219 | $117k–$253k/yr | [SOC hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=soc&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=security-operations) |
-| [Application Security (AppSec)](appsec.md) | 815 | $147k–$300k/yr | [AppSec hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=appsec&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=application-security) |
+| [SOC & Incident Response](soc-and-ir.md) | 1,214 | $117k–$253k/yr | [SOC hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=soc&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=security-operations) |
+| [Application Security (AppSec)](appsec.md) | 813 | $147k–$300k/yr | [AppSec hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=appsec&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=application-security) |
 | [Cloud Security](cloud-security.md) | 298 | $152k–$296k/yr | [Cloud hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=cloud-security&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=cloud-security) |
-| [AI Security & Red-Teaming](ai-red-teaming.md) | 721 | $162k–$321k/yr | [AI Security hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=ai-security&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=offensive-security) |
+| [AI Security & Red-Teaming](ai-red-teaming.md) | 722 | $162k–$321k/yr | [AI Security hub](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=ai-security&src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=offensive-security) |
 | [Paid AI-Security Evaluation Contracts](paid-ai-security-contracts.md) | 54 | Hourly / per-task | [Contract evaluator](https://cyberjobs.cc/part-time-cybersecurity-contracts?src=github-q1-switchers) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&apply=direct) |
 
 **Clearance or visa** is what the posting itself says. Empty means it says nothing, so ask.
@@ -52,7 +52,7 @@ See every contract in [paid-ai-security-contracts.md](paid-ai-security-contracts
 
 ## Newest SOC & IR openings
 
-### United States (845)
+### United States (840)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -179,7 +179,7 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 
 ## Newest AppSec openings
 
-### United States (553)
+### United States (551)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -192,7 +192,7 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 | [Staff Engineer, Application Security](https://cyberjobs.cc/jobs/staff-engineer-application-security-759b4e22e3b3?src=github-q1-switchers) | Chamberlain Group | Remote - California | $133,783.00–$228,241.50/yr |  | Dec 29 |
 | [Application Security Developer III](https://cyberjobs.cc/jobs/application-security-developer-iii-0925d3788bc9?src=github-q1-switchers) | CareSource | Remote, United States | $94,100–$164,800/yr |  | Dec 28 |
 | [Analyst Lead, Cybersecurity](https://cyberjobs.cc/jobs/analyst-lead-cybersecurity-bcc90fbfc71f?src=github-q1-switchers) | FIS | Brown Deer, WI +5 more |  |  | Dec 27 |
-| [Senior DevSecOps Engineer](https://cyberjobs.cc/jobs/senior-devsecops-engineer-c54743ef9c61?src=github-q1-switchers) | BAE Systems | Sterling, VA, United States | $149,603–$254,317/yr |  | Dec 25 |
+| [Senior Principal DevSecOps Engineer](https://cyberjobs.cc/jobs/senior-principal-devsecops-engineer-f666a593a4d6?src=github-q1-switchers) | BAE Systems | Fort Wayne, IN, United States | $108,787–$184,937/yr |  | Dec 25 |
 | [Senior Software Cyber Security Engineer](https://cyberjobs.cc/jobs/senior-software-cyber-security-engineer-09f278c88020?src=github-q1-switchers) | Seasats | San Diego, California, United States | $170,000–$230,000/yr | Clearance, eligible to obtain; No visa sponsorship | Dec 25 |
 | [1759 - DevSecOps Engineer](https://cyberjobs.cc/jobs/1759-devsecops-engineer-8cd1a42d897e?src=github-q1-switchers) | Sigma Defense | Rome, New York +5 more | $120,000–$130,000/yr | Secret, sponsorship stated | Dec 25 |
 | [DevSecOps Engineer](https://cyberjobs.cc/jobs/devsecops-engineer-0fe54a5ae7a3?src=github-q1-switchers) | Baker Tilly | Remote (Chicago, IL +11 more) | $59,200–$86,400/yr |  | Dec 24 |
@@ -500,7 +500,7 @@ The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/
 
 The newest 20 are shown. [All of them are on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=ai-security&src=github-q1-switchers).
 
-### Europe (102)
+### Europe (103)
 
 | Job | Employer | Where | Pay | Clearance or visa | Posted |
 | --- | --- | --- | --- | --- | --- |

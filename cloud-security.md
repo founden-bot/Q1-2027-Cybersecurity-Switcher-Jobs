@@ -1,6 +1,6 @@
 # Cloud Security Engineering Jobs (Q1 2027)
 
-298 jobs open AWS, Azure, GCP, and Kubernetes cloud security roles. Updated **January 1, 2027**. [Back to README](README.md) · [Filter interactively on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=cloud-security&src=github-q1-switchers) · [Subscribe by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=cloud-security).
+298 jobs open AWS, Azure, GCP, and Kubernetes cloud security roles. Updated **January 2, 2027**. [Back to README](README.md) · [Filter interactively on CyberJobs.cc](https://cyberjobs.cc/q1-2027-cybersecurity-hiring?track=cloud-security&src=github-q1-switchers) · [Subscribe by RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-q1-switchers&specialty=cloud-security).
 
 **Clearance or visa** is what the posting itself says. Empty means it says nothing, so ask.
 
